@@ -3,7 +3,9 @@ import logfire
 
 from dotenv import load_dotenv
 from pydantic_ai import Agent
-from pydantic_ai.capabilities import (Thinking)
+from pydantic_ai.capabilities import (
+    Thinking, WebSearch, WebFetch,
+    )
 
 from prompts import SYSTEM_INSTRUCTIONS
 
@@ -15,7 +17,9 @@ agent = Agent(
             model = "ollama:qwen3",
             instructions = SYSTEM_INSTRUCTIONS,
             capabilities = [
-                Thinking(effort="medium")
+                Thinking(effort="medium"),
+                WebSearch(local='duckduckgo'),
+                WebFetch(local=True),
             ]
     )
 
