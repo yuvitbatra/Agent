@@ -29,7 +29,7 @@ async def main():
 
     # Run the agent in a loop to accept user input
     while True:
-        user_input = input("> ")
+        user_input = await asyncio.to_thread(input, "> ")
         if user_input.lower() == "exit":
             print("goodbye!")
             break
