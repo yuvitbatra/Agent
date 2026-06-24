@@ -15,6 +15,7 @@ async def main():
     )
 
     message_history = []
+    MAX_MEMORY_MESSAGES = 10
 
     # Run the agent in a loop to accept user input
     while True:
@@ -32,6 +33,9 @@ async def main():
         print()
 
         message_history.extend(response.new_messages())
+
+        if len(message_history) > MAX_MEMORY_MESSAGES:
+            message_history = message_history[-MAX_MEMORY_MESSAGES:]
 
 if __name__ == "__main__":
     asyncio.run(main())
