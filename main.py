@@ -13,16 +13,25 @@ async def main():
         model = "ollama:qwen3",
         instructions = SYSTEM_INSTRUCTIONS
     )
+
+    message_history = []
+
+    # Run the agent in a loop to accept user input
     while True:
         user_input = input("> ")
         if user_input.lower() == "exit":
             print("goodbye!")
             break
-        async with agent.run_stream(user_input) as response:
+        async with agent.run_stream(
+                user_input,
+                message_history= message_history
+            ) as response:
             async for text in response.stream_text(delta=True):
-                print(text, end=' ', flush=True)
+                print(text, end='', flush=True)
                 await asyncio.sleep(0.03) 
         print()
+
+        message_history.extend(response.new_messages())
 
 if __name__ == "__main__":
     asyncio.run(main())
