@@ -14,6 +14,7 @@ dependencies = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "logfire" },
     { name = "ruff" },
 ]
 
@@ -25,7 +26,10 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-dev = [{ name = "ruff", specifier = ">=0.15.19" }]
+dev = [
+    { name = "logfire", specifier = ">=4.37.0" },
+    { name = "ruff", specifier = ">=0.15.19" },
+]
 
 [[package]]
 name = "aiofile"

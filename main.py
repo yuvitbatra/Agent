@@ -1,19 +1,25 @@
 import asyncio
+import logfire
 
 from dotenv import load_dotenv
 from pydantic_ai import Agent
+from pydantic_ai.capabilities import (Thinking)
 
 from prompts import SYSTEM_INSTRUCTIONS
 
-async def main():
-    load_dotenv()
+load_dotenv()
+logfire.configure()
+logfire.instrument_pydantic_ai()
 
-    agent = Agent(
-        name = "Laksh",
-        model = "ollama:qwen3",
-        instructions = SYSTEM_INSTRUCTIONS
+agent = Agent(
+            model = "ollama:qwen3",
+            instructions = SYSTEM_INSTRUCTIONS,
+            capabilities = [
+                Thinking(effort="medium")
+            ]
     )
 
+async def main():
     message_history = []
     MAX_MEMORY_MESSAGES = 10
 
@@ -29,7 +35,8 @@ async def main():
             ) as response:
             async for text in response.stream_text(delta=True):
                 print(text, end='', flush=True)
-                await asyncio.sleep(0.03) 
+                await asyncio.sleep(0.03)  
+
         print()
 
         message_history.extend(response.new_messages())
