@@ -6,6 +6,9 @@ dist/
 wheels/
 *.egg-info
 
+# Markdown Files
+TODO.md
+
 # Virtual environments
 .venv
 .env
