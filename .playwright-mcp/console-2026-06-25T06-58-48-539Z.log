@@ -1,0 +1,247 @@
+[    1869ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.massimodutti.com/us/lightweight-linen-jacket-l02025600:0
+[    1933ms] [WARNING] Observability not configured @ https://www.massimodutti.com/frontend/client/corefront.js?ts=1782220421246:0
+[    1933ms] [WARNING] Oauth not configured @ https://www.massimodutti.com/frontend/client/corefront.js?ts=1782220421246:0
+[    2076ms] [WARNING] [Growthbook] Config not initialized, returning fallback @ https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:0
+[    2076ms] [WARNING] [Growthbook] Config not initialized, returning fallback @ https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:0
+[    2076ms] [WARNING] [Growthbook] Config not initialized, returning fallback @ https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:0
+[    2076ms] [WARNING] [Growthbook] Config not initialized, returning fallback @ https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:0
+[    2076ms] [WARNING] [Growthbook] Config not initialized, returning fallback @ https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:0
+[    2076ms] [WARNING] [Growthbook] Config not initialized, returning fallback @ https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:0
+[    2152ms] [INFO] Connecting to 'https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/qaqvfkdbyst' violates the following Content Security Policy directive: "connect-src 'self' https://*.google.com https://*.massimodutti.net https://*.massimodutti.com https://*.wide-eyes.it https://*.cookielaw.org https://*.inditex.com https://*.creativecdn.com https://*.pinterest.com https://*.tiktok.com https://*.hotjar.io https://*.optimizely.com https://*.teads.tv https://*.google.com https://*.google.es https://*.snapchat.com https://*.onetrust.com https://*.trackingplan.com https://*.oracleinfinity.io https://*.doubleclick.net https://*.google-analytics.com https://*.googleapis.com https://*.nagich.com https://*.facebook.com/ https://*.branch.io". The policy is report-only, so the violation has been logged but no further action has been taken. @ https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:0
+[    2966ms] [INFO] Loading the script 'https://bat.bing.com/bat.js' violates the following Content Security Policy directive: "script-src-elem 'self' 'unsafe-inline' https://sc-static.net https://*.googletagmanager.com https://*.googleoptimize.com https://*.cookielaw.org https://*.tiktok.com https://*.hotjar.com https://*.pinimg.com https://*.facebook.net https://*.teads.tv https://*.creativecdn.com https://*.doubleclick.net https://*.tradedoubler.com https://*.pinterest.com https://*.nagich.com https://*.optimizely.com https://*.snapchat.com https://*.oracleinfinity.io https://*.googleapis.com https://*.googleadservices.com https://*.google.com https://*.cdn-apple.com https://*.hubtype.com https://*.massimodutti.net https://*.inditex.com https://*.branch.io https://*.jscrambler.com". The policy is report-only, so the violation has been logged but no further action has been taken. @ https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:0
+[    2978ms] TypeError: Cannot read properties of undefined (reading 'indexOf')
+    at <anonymous>:1:83
+    at <anonymous>:1:501
+    at E_ (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:190464)
+    at J8D (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:190580)
+    at X1 (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:142504)
+    at HTMLBodyElement.<anonymous> (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:143402)
+    at HTMLBodyElement.e3O (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:133184)
+    at x2 (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:142929)
+    at Q$6 (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:183826)
+    at X1 (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:142504)
+    at HTMLBodyElement.<anonymous> (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:143402)
+    at HTMLBodyElement.e3O [as insertBefore] (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:133184)
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:982:429
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:983:132
+    at OR (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:984:31)
+    at Md.NR (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:981:92)
+    at Md.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:419:187)
+    at Nd.apply (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:341:466)
+    at hb (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:303:719)
+    at gb (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:303:470)
+    at Md.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:365:473)
+    at Nd.apply (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:341:466)
+    at hb (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:303:719)
+    at ib.Tq (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:303:1286)
+    at tf (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:376:960)
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:838:315
+    at Qz (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:741:1)
+    at Xz.evaluate (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:746:289)
+    at e (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:766:170)
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:308:125
+    at Array.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:767:360)
+    at Array.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:767:100)
+    at onSuccess (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:767:231)
+    at vtp_gtmOnSuccess (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:765:429)
+    at w.<computed> (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:11242)
+    at f.invokeTask (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:20425)
+    at Object.onInvokeTask (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:210635)
+    at f.invokeTask (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:20346)
+    at Z.runTask (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:15298)
+    at invokeTask (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:21513)
+    at invoke (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:21413)
+    at T.args.<computed> (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:10863)
+[    3200ms] [INFO] Creating a worker from 'blob:https://www.massimodutti.com/30fbf0dd-a14d-4a03-84ca-1c9fbfbb712d' violates the following Content Security Policy directive: "script-src 'self' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' https://*.googletagmanager.com https://*.cookielaw.org". Note that 'worker-src' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken. @ https://www.massimodutti.com/MjCH_MANLdaV/Zx/RPHs-Q8di7/OSDubQQ99kELkY/MmxYFhMB/KkY/UABwNcAgB:0
+[    3207ms] [INFO] Loading the script 'https://bat.bing.com/p/action/343239338.js' violates the following Content Security Policy directive: "script-src-elem 'self' 'unsafe-inline' https://sc-static.net https://*.googletagmanager.com https://*.googleoptimize.com https://*.cookielaw.org https://*.tiktok.com https://*.hotjar.com https://*.pinimg.com https://*.facebook.net https://*.teads.tv https://*.creativecdn.com https://*.doubleclick.net https://*.tradedoubler.com https://*.pinterest.com https://*.nagich.com https://*.optimizely.com https://*.snapchat.com https://*.oracleinfinity.io https://*.googleapis.com https://*.googleadservices.com https://*.google.com https://*.cdn-apple.com https://*.hubtype.com https://*.massimodutti.net https://*.inditex.com https://*.branch.io https://*.jscrambler.com". The policy is report-only, so the violation has been logged but no further action has been taken. @ https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:0
+[    3231ms] [INFO] Connecting to 'https://e1-0850197d5e074be58352ddc860645af6.ecs.us-east-1.on.aws/events?cee=no' violates the following Content Security Policy directive: "connect-src 'self' https://*.google.com https://*.massimodutti.net https://*.massimodutti.com https://*.wide-eyes.it https://*.cookielaw.org https://*.inditex.com https://*.creativecdn.com https://*.pinterest.com https://*.tiktok.com https://*.hotjar.io https://*.optimizely.com https://*.teads.tv https://*.google.com https://*.google.es https://*.snapchat.com https://*.onetrust.com https://*.trackingplan.com https://*.oracleinfinity.io https://*.doubleclick.net https://*.google-analytics.com https://*.googleapis.com https://*.nagich.com https://*.facebook.com/ https://*.branch.io". The policy is report-only, so the violation has been logged but no further action has been taken. @ https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:0
+[    3231ms] [INFO] Connecting to 'https://e1-0850197d5e074be58352ddc860645af6.ecs.us-east-1.on.aws/events?cee=no' violates the following Content Security Policy directive: "connect-src 'self' https://*.google.com https://*.massimodutti.net https://*.massimodutti.com https://*.wide-eyes.it https://*.cookielaw.org https://*.inditex.com https://*.creativecdn.com https://*.pinterest.com https://*.tiktok.com https://*.hotjar.io https://*.optimizely.com https://*.teads.tv https://*.google.com https://*.google.es https://*.snapchat.com https://*.onetrust.com https://*.trackingplan.com https://*.oracleinfinity.io https://*.doubleclick.net https://*.google-analytics.com https://*.googleapis.com https://*.nagich.com https://*.facebook.com/ https://*.branch.io". The policy is report-only, so the violation has been logged but no further action has been taken. @ https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:0
+[    3233ms] [INFO] Loading the script 'https://bat.bing.com/p/conversions/t/343239338' violates the following Content Security Policy directive: "script-src-elem 'self' 'unsafe-inline' https://sc-static.net https://*.googletagmanager.com https://*.googleoptimize.com https://*.cookielaw.org https://*.tiktok.com https://*.hotjar.com https://*.pinimg.com https://*.facebook.net https://*.teads.tv https://*.creativecdn.com https://*.doubleclick.net https://*.tradedoubler.com https://*.pinterest.com https://*.nagich.com https://*.optimizely.com https://*.snapchat.com https://*.oracleinfinity.io https://*.googleapis.com https://*.googleadservices.com https://*.google.com https://*.cdn-apple.com https://*.hubtype.com https://*.massimodutti.net https://*.inditex.com https://*.branch.io https://*.jscrambler.com". The policy is report-only, so the violation has been logged but no further action has been taken. @ https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:0
+[    3234ms] [INFO] Loading the image 'https://bat.bing.com/action/0?ti=343239338&tm=gtm002&Ver=2&mid=866ae0a0-2800-4513-b937-14c9d827f689&bo=1&sid=36c09280706311f1914f89730f9a7efa&vid=36c09280706311f1b9ab71aa16119030&vids=0&msclkid=N&pi=918639831&lg=en-US&sw=1512&sh=982&sc=30&tl=Massimo%20Dutti&p=https%3A%2F%2Fwww.massimodutti.com%2Fus%2Flightweight-linen-jacket-l02025600&r=&lt=2149&evt=pageLoad&sv=2&cdb=AQET&rn=147841' violates the following Content Security Policy directive: "img-src 'self' data: https://*.google.es https://*.googletagmanager.com https://*.facebook.com https://*.massimodutti.net https://*.cookielaw.org https://*.teads.tv https://*.snapchat.com https://*.gstatic.com https://*.googleapis.com https://*.hubtype.com https://*.doubleclick.net https://*.google.com https://*.branch.io". The policy is report-only, so the violation has been logged but no further action has been taken. @ https://www.massimodutti.com/us/lightweight-linen-jacket-l02025600:0
+[    3452ms] [INFO] Loading the script 'https://bat.bing.com/p/conversions/s/0.8.66' violates the following Content Security Policy directive: "script-src-elem 'self' 'unsafe-inline' https://sc-static.net https://*.googletagmanager.com https://*.googleoptimize.com https://*.cookielaw.org https://*.tiktok.com https://*.hotjar.com https://*.pinimg.com https://*.facebook.net https://*.teads.tv https://*.creativecdn.com https://*.doubleclick.net https://*.tradedoubler.com https://*.pinterest.com https://*.nagich.com https://*.optimizely.com https://*.snapchat.com https://*.oracleinfinity.io https://*.googleapis.com https://*.googleadservices.com https://*.google.com https://*.cdn-apple.com https://*.hubtype.com https://*.massimodutti.net https://*.inditex.com https://*.branch.io https://*.jscrambler.com". The policy is report-only, so the violation has been logged but no further action has been taken. @ https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:0
+[    3543ms] TypeError: Cannot read properties of undefined (reading 'indexOf')
+    at <anonymous>:1:83
+    at <anonymous>:2:548
+    at E_ (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:190464)
+    at J8D (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:190580)
+    at X1 (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:142504)
+    at HTMLBodyElement.<anonymous> (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:143402)
+    at HTMLBodyElement.e3O (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:133184)
+    at x2 (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:142929)
+    at Q$6 (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:183826)
+    at X1 (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:142504)
+    at HTMLBodyElement.<anonymous> (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:143402)
+    at HTMLBodyElement.e3O [as insertBefore] (https://bdyoomvaq5bp.eu.wpi.jscrambler.com/1yg6iqd2cm8h/1588655105.js:1:133184)
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:982:429
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:983:132
+    at OR (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:984:31)
+    at Md.NR (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:981:92)
+    at Md.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:419:187)
+    at Nd.apply (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:341:466)
+    at hb (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:303:719)
+    at gb (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:303:470)
+    at Md.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:365:473)
+    at Nd.apply (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:341:466)
+    at hb (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:303:719)
+    at ib.Tq (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:303:1286)
+    at tf (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:376:960)
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:838:315
+    at Qz (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:741:1)
+    at Xz.evaluate (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:746:289)
+    at e (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:766:170)
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:308:125
+    at Array.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:767:360)
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:767:100
+    at Array.qB (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:767:380)
+    at Object.execute (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:767:100)
+    at uB (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:767:742)
+    at xB (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:771:183)
+    at HD (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:815:231)
+    at Array.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TBBBJL:819:209)
+    at zD.bind.c.push (https://www.googletagmanager.com/gtag/js?id=G-NOTFORGA4TRACKING&cx=c&gtm=4e66n1:590:69)
+    at zD.bind.c.push (https://www.googletagmanager.com/gtag/destination?id=AW-962340772&cx=c&gtm=4e66n1:660:69)
+    at c.push (https://www.googletagmanager.com/gtag/js?id=G-F6ZL9NT6KE&cx=c&gtm=4e66n1:749:69)
+    at Object.next (https://www.massimodutti.com/frontend/client/5c49e1402859476fbac549458372a46d/96539.js:1:71207)
+    at d.subscribe.p (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:845426)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1102884
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:930109
+    at l (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:633883)
+    at tn.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:929948)
+    at Object.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1329496)
+    at R.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:530235)
+    at U._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529911)
+    at U.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1082609
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:87166
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:345843
+    at t.work (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:449621)
+    at t._execute (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1063655)
+    at t.execute (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:345545)
+    at m.flush (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:929328)
+    at t.schedule (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:345466)
+    at m.schedule (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:929114)
+    at s (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:449601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:345832
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at B.subscribe.F (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:640242)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at B.subscribe.F (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:640242)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1102884
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:930109
+    at l (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:633883)
+    at tn.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:929948)
+    at tn.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:568884)
+    at tn.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1584468)
+    at tn.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1589616)
+    at R.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:530235)
+    at U._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529911)
+    at U.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at B.subscribe.F (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:640242)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at B.subscribe.F (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:640242)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at v (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:384799)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:389220
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1102884
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529911)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at B.subscribe.F (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:640242)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:386701
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529911)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at B.subscribe.F (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:640242)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:457095
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at d.subscribe.p (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:845438)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at d.subscribe.p (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:845438)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:87166
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at subscribe.y (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:844323)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:457095
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1026767
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1102884
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at B.subscribe.F (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:640242)
+    at l._next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:1076863)
+    at l.next (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:529601)
+    at https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:395398
+    at f.invoke (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:19807)
+    at Object.onInvoke (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:210820)
+    at f.invoke (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:19747)
+    at Z.run (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:14643)
+    at https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:26245
+    at f.invokeTask (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:20425)
+    at Object.onInvokeTask (https://www.massimodutti.com/frontend/client/main.js?ts=1782220421246:1:210635)
+    at f.invokeTask (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:20346)
+    at Z.runTask (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:15298)
+    at ce (https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:1:22490)
+[    3565ms] [INFO] Connecting to 'https://bat.bing.com/p/conversions/c/l' violates the following Content Security Policy directive: "connect-src 'self' https://*.google.com https://*.massimodutti.net https://*.massimodutti.com https://*.wide-eyes.it https://*.cookielaw.org https://*.inditex.com https://*.creativecdn.com https://*.pinterest.com https://*.tiktok.com https://*.hotjar.io https://*.optimizely.com https://*.teads.tv https://*.google.com https://*.google.es https://*.snapchat.com https://*.onetrust.com https://*.trackingplan.com https://*.oracleinfinity.io https://*.doubleclick.net https://*.google-analytics.com https://*.googleapis.com https://*.nagich.com https://*.facebook.com/ https://*.branch.io". The policy is report-only, so the violation has been logged but no further action has been taken. @ https://www.massimodutti.com/frontend/client/polyfills.js?ts=1782220421246:0
+[    3996ms] [LOG] %c[IND]%c You are running %c MacOS %c Operating system, %c Chrome %c browser, version: %c 149 color: White; background: #17384c; font-weight: bold; padding: 3px; border-radius:3px 0 0 3px; color: Black; background: #50e590; font-weight: bold; padding: 3px color: White; background: #17384c; font-weight: bold; padding: 3px; color: Black; background: #50e590; font-weight: bold; padding: 3px color: White; background: #17384c; font-weight: bold; padding: 3px; color: Black; background: #50e590; font-weight: bold; padding: 3px color: White; background: #17384c; font-weight: bold; padding: 3px; border-radius:0 3px 3px 0 @ https://aacdn.nagich.com/core/4.2.1/accessibility.js:0
+[    3996ms] [LOG] %c[IND]%c Version %c4.2.2%c color: White; background: #17384c; font-weight: bold; padding: 3px; border-radius:3px 0 0 3px; color: Black; background: #50e590; font-weight: bold; padding: 3px color: White; background: #17384c; font-weight: bold; padding: 3px; border-radius:0 3px 3px 0  @ https://aacdn.nagich.com/core/4.2.1/accessibility.js:0
+[   30695ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CAOP60BC77U56BB6AMUG&lib=ttq:0

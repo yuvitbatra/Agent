@@ -1,0 +1,1162 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img [ref=e6]
+        - link "Live Scores" [ref=e9] [cursor=pointer]:
+          - /url: /cricket-match/live-scores
+        - link "Schedule" [ref=e11] [cursor=pointer]:
+          - /url: /cricket-schedule/upcoming-series/international
+        - link "Archives" [ref=e13] [cursor=pointer]:
+          - /url: /cricket-scorecard-archives
+        - generic [ref=e14] [cursor=pointer]:
+          - link "News" [ref=e15]:
+            - /url: /cricket-news
+          - img [ref=e16]
+        - generic [ref=e18] [cursor=pointer]:
+          - link "Series" [ref=e19]:
+            - /url: /cricket-schedule/series/all
+          - img [ref=e20]
+        - generic [ref=e22] [cursor=pointer]:
+          - link "Teams" [ref=e23]:
+            - /url: /cricket-team
+          - img [ref=e24]
+        - generic [ref=e26] [cursor=pointer]:
+          - link "Videos" [ref=e27]:
+            - /url: /cricket-videos
+          - img [ref=e28]
+        - generic [ref=e30] [cursor=pointer]:
+          - link "Rankings" [ref=e31]:
+            - /url: /cricket-stats/icc-rankings/men/batting
+          - img [ref=e32]
+        - generic [ref=e34] [cursor=pointer]:
+          - link "More" [ref=e35]:
+            - /url: "#!"
+          - img [ref=e36]
+        - link "Go Premium" [ref=e38] [cursor=pointer]:
+          - /url: /premium-subscription/user/select-plan/cricbuzz-promo
+        - link [ref=e39] [cursor=pointer]:
+          - /url: /premium-subscription/user/login
+          - img [ref=e41]
+      - generic [ref=e43]:
+        - link "MATCHES" [ref=e44] [cursor=pointer]:
+          - /url: /cricket-match/live-scores
+        - generic [ref=e45]:
+          - link "ENG vs NZ - Preview" [ref=e46] [cursor=pointer]:
+            - /url: /live-cricket-scores/129574/eng-vs-nz-3rd-test-new-zealand-tour-of-england-2026
+            - generic [ref=e47]: ENG vs NZ - Preview
+          - link "INDW vs BANW - Preview" [ref=e48] [cursor=pointer]:
+            - /url: /live-cricket-scores/121961/indw-vs-banw-23rd-match-group-a-icc-womens-t20-world-cup-2026
+            - generic [ref=e49]: INDW vs BANW - Preview
+          - link "WI vs SL - Preview" [ref=e50] [cursor=pointer]:
+            - /url: /live-cricket-scores/152416/wi-vs-sl-1st-test-sri-lanka-tour-of-west-indies-2026
+            - generic [ref=e51]: WI vs SL - Preview
+          - link "TSK vs SFU - TSK won" [ref=e52] [cursor=pointer]:
+            - /url: /live-cricket-scores/150690/tsk-vs-sfu-8th-match-major-league-cricket-2026
+            - generic [ref=e53]: TSK vs SFU - TSK won
+          - link "RSAW vs NEDW - Preview" [ref=e54] [cursor=pointer]:
+            - /url: /live-cricket-scores/121967/rsaw-vs-nedw-24th-match-group-a-icc-womens-t20-world-cup-2026
+            - generic [ref=e55]: RSAW vs NEDW - Preview
+        - generic [ref=e56] [cursor=pointer]:
+          - text: ALL
+          - img [ref=e57]
+      - generic:
+        - generic [ref=e59]:
+          - button "All" [ref=e60] [cursor=pointer]
+          - button "Live Now" [ref=e61] [cursor=pointer]
+          - button "Today" [ref=e62] [cursor=pointer]
+        - list [ref=e63]:
+          - generic [ref=e64]:
+            - generic [ref=e65]: INTERNATIONAL
+            - generic [ref=e66]:
+              - generic [ref=e67]:
+                - link "New Zealand tour of England" [ref=e68] [cursor=pointer]:
+                  - /url: /cricket-series/10559/new-zealand-tour-of-england
+                - link "England vs New Zealand 3rd Test" [ref=e70] [cursor=pointer]:
+                  - /url: /live-cricket-scores/129574/eng-vs-nz-3rd-test-new-zealand-tour-of-england
+                  - generic [ref=e72]: England vs New Zealand
+                  - generic [ref=e73]: 3rd Test
+              - generic [ref=e74]:
+                - link "West Indies v Sri Lanka 2026" [ref=e75] [cursor=pointer]:
+                  - /url: /cricket-series/11946/west-indies-v-sri-lanka-2026
+                - link "West Indies vs Sri Lanka 1st Test" [ref=e77] [cursor=pointer]:
+                  - /url: /live-cricket-scores/152416/wi-vs-sl-1st-test-west-indies-v-sri-lanka-2026
+                  - generic [ref=e79]: West Indies vs Sri Lanka
+                  - generic [ref=e80]: 1st Test
+              - generic [ref=e81]:
+                - link "ICC Mens T20 World Cup Americas Sub Regional Qualifier 2026" [ref=e82] [cursor=pointer]:
+                  - /url: /cricket-series/12565/icc-mens-t20-world-cup-americas-sub-regional-qualifier-2026
+                - generic [ref=e83]:
+                  - link "Bahamas vs Panama 5th Match" [ref=e84] [cursor=pointer]:
+                    - /url: /live-cricket-scores/161505/bhm-vs-pan-5th-match-icc-mens-t20-world-cup-americas-sub-regional-qualifier-2026
+                    - generic [ref=e86]: Bahamas vs Panama
+                    - generic [ref=e87]: 5th Match
+                  - link "Brazil vs Belize 6th Match" [ref=e88] [cursor=pointer]:
+                    - /url: /live-cricket-scores/161516/brazil-vs-blz-6th-match-icc-mens-t20-world-cup-americas-sub-regional-qualifier-2026
+                    - generic [ref=e90]: Brazil vs Belize
+                    - generic [ref=e91]: 6th Match
+                  - link "Bermuda vs Panama 7th Match" [ref=e92] [cursor=pointer]:
+                    - /url: /live-cricket-scores/161527/ber-vs-pan-7th-match-icc-mens-t20-world-cup-americas-sub-regional-qualifier-2026
+                    - generic [ref=e94]: Bermuda vs Panama
+                    - generic [ref=e95]: 7th Match
+                  - link "Bahamas vs Brazil 8th Match" [ref=e96] [cursor=pointer]:
+                    - /url: /live-cricket-scores/161538/bhm-vs-brazil-8th-match-icc-mens-t20-world-cup-americas-sub-regional-qualifier-2026
+                    - generic [ref=e98]: Bahamas vs Brazil
+                    - generic [ref=e99]: 8th Match
+              - generic [ref=e100]:
+                - link "Asia Pacific Cricket Champions Trophy 2026" [ref=e101] [cursor=pointer]:
+                  - /url: /cricket-series/12635/asia-pacific-cricket-champions-trophy-2026
+                - generic [ref=e102]:
+                  - link "Uzbekistan vs Thailand 5th Match" [ref=e103] [cursor=pointer]:
+                    - /url: /live-cricket-scores/162037/uz-vs-thai-5th-match-asia-pacific-cricket-champions-trophy-2026
+                    - generic [ref=e105]: Uzbekistan vs Thailand
+                    - generic [ref=e106]: 5th Match
+                  - link "Singapore vs Indonesia 6th Match" [ref=e107] [cursor=pointer]:
+                    - /url: /live-cricket-scores/162044/sin-vs-idn-6th-match-asia-pacific-cricket-champions-trophy-2026
+                    - generic [ref=e109]: Singapore vs Indonesia
+                    - generic [ref=e110]: 6th Match
+                  - link "TBC vs TBC 3rd Place Play-off" [ref=e111] [cursor=pointer]:
+                    - /url: /live-cricket-scores/162048/tbc-vs-tbc-3rd-place-play-off-asia-pacific-cricket-champions-trophy-2026
+                    - generic [ref=e113]: TBC vs TBC
+                    - generic [ref=e114]: 3rd Place Play-off
+          - generic [ref=e115]:
+            - generic [ref=e116]: LEAGUE
+            - generic [ref=e117]:
+              - generic [ref=e118]:
+                - link "Major League Cricket 2026" [ref=e119] [cursor=pointer]:
+                  - /url: /cricket-series/11793/major-league-cricket-2026
+                - generic [ref=e120]:
+                  - link "Texas Super Kings vs San Francisco Unicorns 8th Match" [ref=e121] [cursor=pointer]:
+                    - /url: /live-cricket-scores/150690/tsk-vs-sfu-8th-match-major-league-cricket-2026
+                    - generic [ref=e123]: Texas Super Kings vs San Francisco Unicorns
+                    - generic [ref=e124]: 8th Match
+                  - link "Washington Freedom vs Seattle Orcas 9th Match" [ref=e125] [cursor=pointer]:
+                    - /url: /live-cricket-scores/150701/waf-vs-sor-9th-match-major-league-cricket-2026
+                    - generic [ref=e127]: Washington Freedom vs Seattle Orcas
+                    - generic [ref=e128]: 9th Match
+              - generic [ref=e129]:
+                - link "MPPL 2026" [ref=e130] [cursor=pointer]:
+                  - /url: /cricket-series/12530/mppl-2026
+                - generic [ref=e131]:
+                  - link "Jabalpur Royal Lions vs Bundelkhand Bulls 44th Match" [ref=e132] [cursor=pointer]:
+                    - /url: /live-cricket-scores/160788/jrl-vs-bkb-44th-match-mppl-2026
+                    - generic [ref=e134]: Jabalpur Royal Lions vs Bundelkhand Bulls
+                    - generic [ref=e135]: 44th Match
+                  - link "Gwalior Cheetahs vs Royal Nimar Eagles 45th Match" [ref=e136] [cursor=pointer]:
+                    - /url: /live-cricket-scores/160799/gc-vs-rne-45th-match-mppl-2026
+                    - generic [ref=e138]: Gwalior Cheetahs vs Royal Nimar Eagles
+                    - generic [ref=e139]: 45th Match
+                  - link "Royal Nimar Eagles vs Rewa Jaguars Semi Final 1" [ref=e140] [cursor=pointer]:
+                    - /url: /live-cricket-scores/160810/rne-vs-rj-semi-final-1-mppl-2026
+                    - generic [ref=e142]: Royal Nimar Eagles vs Rewa Jaguars
+                    - generic [ref=e143]: Semi Final 1
+                  - link "Chambal Ghariyals vs Jabalpur Royal Lions Semi Final 2" [ref=e144] [cursor=pointer]:
+                    - /url: /live-cricket-scores/160821/cg-vs-jrl-semi-final-2-mppl-2026
+                    - generic [ref=e146]: Chambal Ghariyals vs Jabalpur Royal Lions
+                    - generic [ref=e147]: Semi Final 2
+              - generic [ref=e148]:
+                - link "KSCA T20 2026" [ref=e149] [cursor=pointer]:
+                  - /url: /cricket-series/12541/ksca-t20-2026
+                - generic [ref=e150]:
+                  - link "Kalyani Bengaluru Blasters vs Coastal Kings Mangaluru 9th Match" [ref=e151] [cursor=pointer]:
+                    - /url: /live-cricket-scores/160920/kbb-vs-ckm-9th-match-ksca-t20-2026
+                    - generic [ref=e153]: Kalyani Bengaluru Blasters vs Coastal Kings Mangaluru
+                    - generic [ref=e154]: 9th Match
+                  - link "Shivamogga Yodhas vs Hubli Tigers 10th Match" [ref=e155] [cursor=pointer]:
+                    - /url: /live-cricket-scores/160931/smy-vs-ht-10th-match-ksca-t20-2026
+                    - generic [ref=e157]: Shivamogga Yodhas vs Hubli Tigers
+                    - generic [ref=e158]: 10th Match
+                  - link "Coastal Kings Mangaluru vs Mysore Warriors 11th Match" [ref=e159] [cursor=pointer]:
+                    - /url: /live-cricket-scores/160942/ckm-vs-mw-11th-match-ksca-t20-2026
+                    - generic [ref=e161]: Coastal Kings Mangaluru vs Mysore Warriors
+                    - generic [ref=e162]: 11th Match
+                  - link "Hubli Tigers vs Gulbarga Mystics 12th Match" [ref=e163] [cursor=pointer]:
+                    - /url: /live-cricket-scores/160953/ht-vs-gbm-12th-match-ksca-t20-2026
+                    - generic [ref=e165]: Hubli Tigers vs Gulbarga Mystics
+                    - generic [ref=e166]: 12th Match
+          - generic [ref=e167]:
+            - generic [ref=e168]: DOMESTIC
+            - generic [ref=e170]:
+              - link "India A tour of Sri Lanka 2026" [ref=e171] [cursor=pointer]:
+                - /url: /cricket-series/12283/india-a-tour-of-sri-lanka-2026
+              - link "India A vs Sri Lanka A 1st Unofficial Test" [ref=e173] [cursor=pointer]:
+                - /url: /live-cricket-scores/156680/inda-vs-sla-1st-unofficial-test-india-a-tour-of-sri-lanka-2026
+                - generic [ref=e175]: India A vs Sri Lanka A
+                - generic [ref=e176]: 1st Unofficial Test
+          - generic [ref=e177]:
+            - generic [ref=e178]: WOMEN
+            - generic [ref=e179]:
+              - generic [ref=e180]:
+                - link "ICC Women's T20 World Cup" [ref=e181] [cursor=pointer]:
+                  - /url: /cricket-series/10119/icc-womens-t20-world-cup
+                - generic [ref=e182]:
+                  - link "England Women vs West Indies Women 22nd Match, Group B" [ref=e183] [cursor=pointer]:
+                    - /url: /live-cricket-scores/121956/engw-vs-wiw-22nd-match-group-b-icc-womens-t20-world-cup
+                    - generic [ref=e185]: England Women vs West Indies Women
+                    - generic [ref=e186]: 22nd Match, Group B
+                  - link "India Women vs Bangladesh Women 23rd Match, Group A" [ref=e187] [cursor=pointer]:
+                    - /url: /live-cricket-scores/121961/indw-vs-banw-23rd-match-group-a-icc-womens-t20-world-cup
+                    - generic [ref=e189]: India Women vs Bangladesh Women
+                    - generic [ref=e190]: 23rd Match, Group A
+                  - link "South Africa Women vs Netherlands Women 24th Match, Group A" [ref=e191] [cursor=pointer]:
+                    - /url: /live-cricket-scores/121967/rsaw-vs-nedw-24th-match-group-a-icc-womens-t20-world-cup
+                    - generic [ref=e193]: South Africa Women vs Netherlands Women
+                    - generic [ref=e194]: 24th Match, Group A
+              - generic [ref=e195]:
+                - link "India A Women tour of England 2026" [ref=e196] [cursor=pointer]:
+                  - /url: /cricket-series/12144/india-a-women-tour-of-england-2026
+                - link "England A Women vs India A Women Unofficial 3rd T20" [ref=e198] [cursor=pointer]:
+                  - /url: /live-cricket-scores/155133/engaw-vs-indwa-unofficial-3rd-t20-india-a-women-tour-of-england-2026
+                  - generic [ref=e200]: England A Women vs India A Women
+                  - generic [ref=e201]: Unofficial 3rd T20
+              - generic [ref=e202]:
+                - link "Sri Lanka Women U19 tour of India 2026" [ref=e203] [cursor=pointer]:
+                  - /url: /cricket-series/12222/sri-lanka-women-u19-tour-of-india-2026
+                - link "India Women U19 vs Sri Lanka Women U19 2nd unofficial T20" [ref=e205] [cursor=pointer]:
+                  - /url: /live-cricket-scores/155738/indwu19-vs-slwu19-2nd-unofficial-t20-sri-lanka-women-u19-tour-of-india-2026
+                  - generic [ref=e207]: India Women U19 vs Sri Lanka Women U19
+                  - generic [ref=e208]: 2nd unofficial T20
+    - main [ref=e209]:
+      - generic [ref=e210]:
+        - generic [ref=e212]:
+          - generic [ref=e216]:
+            - link "3rd Test • New Zealand tour of England, 2026 Test england England new-zealand New Zealand Today • 3:30 PM" [ref=e217] [cursor=pointer]:
+              - /url: /live-cricket-scores/129574/eng-vs-nz-3rd-test-new-zealand-tour-of-england-2026
+              - generic [ref=e218]:
+                - generic [ref=e219]: 3rd Test • New Zealand tour of England, 2026
+                - generic [ref=e220]: Test
+              - generic [ref=e221]:
+                - generic [ref=e223]:
+                  - img "england" [ref=e225]
+                  - generic [ref=e226]: England
+                - generic [ref=e228]:
+                  - img "new-zealand" [ref=e230]
+                  - generic [ref=e231]: New Zealand
+              - generic [ref=e232]: Today • 3:30 PM
+            - link "Schedule" [ref=e234] [cursor=pointer]:
+              - /url: /cricket-series/10559/new-zealand-tour-of-england-2026/matches
+          - generic [ref=e237]:
+            - generic [ref=e245] [cursor=pointer]:
+              - link "Image for Taboola Advertising Unit" [ref=e246]:
+                - /url: https://poloreserve.in
+                - img "Image for Taboola Advertising Unit" [ref=e248]
+              - link "3BHKs from 1.95Cr* at Breez Builders & Developers in Sohna Breez Polo Reserve in Taboola advertising section Learn More" [ref=e250]:
+                - /url: https://poloreserve.in
+                - generic [ref=e251]:
+                  - link "3BHKs from 1.95Cr* at Breez Builders & Developers in Sohna" [ref=e252]
+                  - link "Breez Polo Reserve in Taboola advertising section" [ref=e253]: Breez Polo Reserve
+                  - button "Learn More" [ref=e255]
+            - generic [ref=e256]:
+              - link "23rd Match, Group A • ICC Women's T20 World Cup 2026 T20I india-women India Women bangladesh-women Bangladesh Women Today • 7:00 PM" [ref=e257] [cursor=pointer]:
+                - /url: /live-cricket-scores/121961/indw-vs-banw-23rd-match-group-a-icc-womens-t20-world-cup-2026
+                - generic [ref=e258]:
+                  - generic [ref=e259]: 23rd Match, Group A • ICC Women's T20 World Cup 2026
+                  - generic [ref=e260]: T20I
+                - generic [ref=e261]:
+                  - generic [ref=e263]:
+                    - img "india-women" [ref=e265]
+                    - generic [ref=e266]: India Women
+                  - generic [ref=e268]:
+                    - img "bangladesh-women" [ref=e270]
+                    - generic [ref=e271]: Bangladesh Women
+                - generic [ref=e272]: Today • 7:00 PM
+              - generic [ref=e273]:
+                - link "Forecast" [ref=e274] [cursor=pointer]:
+                  - /url: /cricket-match-forecast/121961/indw-vs-banw-23rd-match-group-a-icc-womens-t20-world-cup-2026
+                - link "Table" [ref=e275] [cursor=pointer]:
+                  - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026/points-table
+                - link "Schedule" [ref=e276] [cursor=pointer]:
+                  - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026/matches
+          - generic [ref=e280]:
+            - link "1st Test • Sri Lanka tour of West Indies 2026 Test west-indies West Indies sri-lanka Sri Lanka Today • 7:30 PM" [ref=e281] [cursor=pointer]:
+              - /url: /live-cricket-scores/152416/wi-vs-sl-1st-test-sri-lanka-tour-of-west-indies-2026
+              - generic [ref=e282]:
+                - generic [ref=e283]: 1st Test • Sri Lanka tour of West Indies 2026
+                - generic [ref=e284]: Test
+              - generic [ref=e285]:
+                - generic [ref=e287]:
+                  - img "west-indies" [ref=e289]
+                  - generic [ref=e290]: West Indies
+                - generic [ref=e292]:
+                  - img "sri-lanka" [ref=e294]
+                  - generic [ref=e295]: Sri Lanka
+              - generic [ref=e296]: Today • 7:30 PM
+            - link "Schedule" [ref=e298] [cursor=pointer]:
+              - /url: /cricket-series/11946/sri-lanka-tour-of-west-indies-2026/matches
+          - generic [ref=e302]:
+            - link "8th Match • Major League Cricket 2026 T20 texas-super-kings TSK 161-8 (20) san-francisco-unicorns SFU 139 (17.4) Texas Super Kings won by 22 runs" [ref=e303] [cursor=pointer]:
+              - /url: /live-cricket-scores/150690/tsk-vs-sfu-8th-match-major-league-cricket-2026
+              - generic [ref=e304]:
+                - generic [ref=e305]: 8th Match • Major League Cricket 2026
+                - generic [ref=e306]: T20
+              - generic [ref=e307]:
+                - generic [ref=e308]:
+                  - generic [ref=e309]:
+                    - img "texas-super-kings" [ref=e311]
+                    - generic [ref=e312]: TSK
+                  - generic [ref=e313]: 161-8 (20)
+                - generic [ref=e314]:
+                  - generic [ref=e315]:
+                    - img "san-francisco-unicorns" [ref=e317]
+                    - generic [ref=e318]: SFU
+                  - generic [ref=e319]: 139 (17.4)
+              - generic [ref=e320]: Texas Super Kings won by 22 runs
+            - generic [ref=e321]:
+              - link "Points Table" [ref=e322] [cursor=pointer]:
+                - /url: /cricket-series/11793/major-league-cricket-2026/points-table
+              - link "Schedule" [ref=e323] [cursor=pointer]:
+                - /url: /cricket-series/11793/major-league-cricket-2026/matches
+          - generic [ref=e327]:
+            - link "24th Match, Group A • ICC Women's T20 World Cup 2026 T20I south-africa-women South Africa Women netherlands-women Netherlands Women Today • 11:00 PM" [ref=e328] [cursor=pointer]:
+              - /url: /live-cricket-scores/121967/rsaw-vs-nedw-24th-match-group-a-icc-womens-t20-world-cup-2026
+              - generic [ref=e329]:
+                - generic [ref=e330]: 24th Match, Group A • ICC Women's T20 World Cup 2026
+                - generic [ref=e331]: T20I
+              - generic [ref=e332]:
+                - generic [ref=e334]:
+                  - img "south-africa-women" [ref=e336]
+                  - generic [ref=e337]: South Africa Women
+                - generic [ref=e339]:
+                  - img "netherlands-women" [ref=e341]
+                  - generic [ref=e342]: Netherlands Women
+              - generic [ref=e343]: Today • 11:00 PM
+            - generic [ref=e344]:
+              - link "Forecast" [ref=e345] [cursor=pointer]:
+                - /url: /cricket-match-forecast/121967/rsaw-vs-nedw-24th-match-group-a-icc-womens-t20-world-cup-2026
+              - link "Table" [ref=e346] [cursor=pointer]:
+                - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026/points-table
+              - link "Schedule" [ref=e347] [cursor=pointer]:
+                - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026/matches
+          - generic [ref=e351]:
+            - 'link "1st Unofficial Test • India A tour of Sri Lanka 2026 FC india-a INDA 82-1 sri-lanka-a SLA Day 1: Lunch Break" [ref=e352] [cursor=pointer]':
+              - /url: /live-cricket-scores/156680/inda-vs-sla-1st-unofficial-test-india-a-tour-of-sri-lanka-2026
+              - generic [ref=e353]:
+                - generic [ref=e354]: 1st Unofficial Test • India A tour of Sri Lanka 2026
+                - generic [ref=e355]: FC
+              - generic [ref=e356]:
+                - generic [ref=e357]:
+                  - generic [ref=e358]:
+                    - img "india-a" [ref=e360]
+                    - generic [ref=e361]: INDA
+                  - generic [ref=e362]: 82-1
+                - generic [ref=e364]:
+                  - img "sri-lanka-a" [ref=e366]
+                  - generic [ref=e367]: SLA
+              - generic [ref=e368]: "Day 1: Lunch Break"
+            - link "Schedule" [ref=e370] [cursor=pointer]:
+              - /url: /cricket-series/12283/india-a-tour-of-sri-lanka-2026/matches
+        - button [ref=e371] [cursor=pointer]
+      - generic [ref=e375]:
+        - heading "Women's T20WC" [level=1] [ref=e376]:
+          - link "Women's T20WC" [ref=e377] [cursor=pointer]:
+            - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026
+        - generic [ref=e378]:
+          - link "Home" [ref=e379] [cursor=pointer]:
+            - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026
+          - link "Matches" [ref=e380] [cursor=pointer]:
+            - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026/matches
+          - link "News" [ref=e381] [cursor=pointer]:
+            - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026/news
+          - link "Points Table" [ref=e382] [cursor=pointer]:
+            - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026/points-table
+          - link "Stats" [ref=e383] [cursor=pointer]:
+            - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026/stats
+          - link "Squads" [ref=e384] [cursor=pointer]:
+            - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026/squads
+      - generic [ref=e385]:
+        - generic [ref=e386]: Quick Access
+        - generic [ref=e388]:
+          - link "Women's World Cup" [ref=e389] [cursor=pointer]:
+            - /url: /cricket-series/10119/icc-womens-t20-world-cup-2026
+            - img [ref=e390]
+            - paragraph [ref=e392]: Women's World Cup
+          - link "India - Men" [ref=e393] [cursor=pointer]:
+            - /url: /cricket-team/india/2
+            - img [ref=e394]
+            - paragraph [ref=e396]: India - Men
+          - link "India - Women" [ref=e397] [cursor=pointer]:
+            - /url: /cricket-team/indw/97
+            - img [ref=e398]
+            - paragraph [ref=e400]: India - Women
+          - link "Go ad-free" [ref=e401] [cursor=pointer]:
+            - /url: /premium-subscription/user/select-plan/cricbuzz-promo/99
+            - img [ref=e402]
+            - paragraph [ref=e404]: Go ad-free
+      - generic [ref=e406]:
+        - generic [ref=e407]:
+          - generic [ref=e408]:
+            - img [ref=e409]
+            - heading "Caution" [level=2] [ref=e411]
+          - button "Close caution" [ref=e412] [cursor=pointer]:
+            - img [ref=e413]
+        - paragraph [ref=e415]: Cricbuzz is not associated with any betting or gambling platforms, including “Cricbuzz Bet” or any similar services. For a safe and authentic experience, use only our official website and mobile apps on the Google Play Store and Apple App Store.
+      - generic [ref=e416]:
+        - generic [ref=e419]:
+          - generic [ref=e420]:
+            - heading "LATEST NEWS" [level=2] [ref=e421]
+            - generic [ref=e422]:
+              - link "Bowlers rescue TSK after batting wobble 40m ago" [ref=e423] [cursor=pointer]:
+                - /url: /cricket-news/139310/bowlers-rescue-tsk-after-batting-wobble
+                - generic [ref=e424]: Bowlers rescue TSK after batting wobble
+                - generic [ref=e425]: 40m ago
+              - separator [ref=e426]
+              - link "A pace problem India can no longer ignore 5h ago" [ref=e427] [cursor=pointer]:
+                - /url: /cricket-news/139309/a-pace-problem-india-can-no-longer-ignore
+                - generic [ref=e428]: A pace problem India can no longer ignore
+                - generic [ref=e429]: 5h ago
+              - separator [ref=e430]
+              - link "How Seattle Orcas turned a missed airport pick-up into AI revolution 5h ago" [ref=e431] [cursor=pointer]:
+                - /url: /cricket-news/139308/how-seattle-orcas-turned-a-missed-airport-pick-up-into-ai-revolution
+                - generic [ref=e432]: How Seattle Orcas turned a missed airport pick-up into AI revolution
+                - generic [ref=e433]: 5h ago
+              - separator [ref=e434]
+              - 'link "We got out of same situation last year: Shafali Verma 6h ago" [ref=e435] [cursor=pointer]':
+                - /url: /cricket-news/139307/we-got-out-of-same-situation-last-year-shafali-verma
+                - generic [ref=e436]: "We got out of same situation last year: Shafali Verma"
+                - generic [ref=e437]: 6h ago
+              - separator [ref=e438]
+              - link "Clinical England book semifinal spot 6h ago" [ref=e439] [cursor=pointer]:
+                - /url: /cricket-news/139306/clinical-england-book-semifinal-spot
+                - generic [ref=e440]: Clinical England book semifinal spot
+                - generic [ref=e441]: 6h ago
+              - separator [ref=e442]
+              - link "Latham backs New Zealand's 'old-school' route to series win 12h ago" [ref=e443] [cursor=pointer]:
+                - /url: /cricket-news/139305/latham-backs-new-zealands-old-school-route-to-series-win
+                - generic [ref=e444]: Latham backs New Zealand's 'old-school' route to series win
+                - generic [ref=e445]: 12h ago
+              - separator [ref=e446]
+              - link "South Africa hope to avoid male counterparts' fate 14h ago" [ref=e447] [cursor=pointer]:
+                - /url: /cricket-news/139304/south-africa-hope-to-avoid-male-counterparts-fate
+                - generic [ref=e448]: South Africa hope to avoid male counterparts' fate
+                - generic [ref=e449]: 14h ago
+              - separator [ref=e450]
+              - link "A tale of two potential debuts 14h ago" [ref=e451] [cursor=pointer]:
+                - /url: /cricket-news/139303/a-tale-of-two-potential-debuts
+                - generic [ref=e452]: A tale of two potential debuts
+                - generic [ref=e453]: 14h ago
+              - separator [ref=e454]
+              - link "Stokes apologises to teammates after nightclub controversy 15h ago" [ref=e455] [cursor=pointer]:
+                - /url: /cricket-news/139302/stokes-apologises-to-teammates-after-nightclub-controversy
+                - generic [ref=e456]: Stokes apologises to teammates after nightclub controversy
+                - generic [ref=e457]: 15h ago
+              - separator [ref=e458]
+              - link "Unsettled India look to keep campaign alive in Manchester 15h ago" [ref=e459] [cursor=pointer]:
+                - /url: /cricket-news/139301/unsettled-india-look-to-keep-campaign-alive-in-manchester
+                - generic [ref=e460]: Unsettled India look to keep campaign alive in Manchester
+                - generic [ref=e461]: 15h ago
+            - link "More News" [ref=e463] [cursor=pointer]:
+              - /url: /cricket-news
+              - button "More News" [ref=e464]
+          - generic [ref=e465]:
+            - heading "LATEST PHOTOS" [level=2] [ref=e466]
+            - generic [ref=e467]:
+              - link "kane-williamson-retires Kane Williamson retires Fri, Jun 12, 2026" [ref=e468] [cursor=pointer]:
+                - /url: /cricket-gallery/6068/kane-williamson-retires
+                - img "kane-williamson-retires" [ref=e469]
+                - generic [ref=e470]: Kane Williamson retires
+                - generic [ref=e471]: Fri, Jun 12, 2026
+              - separator [ref=e472]
+              - link "2026-t20-world-cup-final-indias-celebrations 2026 T20 World Cup final - India's celebrations Sun, Mar 8, 2026" [ref=e473] [cursor=pointer]:
+                - /url: /cricket-gallery/6067/2026-t20-world-cup-final-indias-celebrations
+                - img "2026-t20-world-cup-final-indias-celebrations" [ref=e474]
+                - generic [ref=e475]: 2026 T20 World Cup final - India's celebrations
+                - generic [ref=e476]: Sun, Mar 8, 2026
+              - separator [ref=e477]
+              - link "india-vs-new-zealand-3rd-odi-indore India vs New Zealand, 3rd ODI, Indore Sun, Jan 18, 2026" [ref=e478] [cursor=pointer]:
+                - /url: /cricket-gallery/6066/india-vs-new-zealand-3rd-odi-indore
+                - img "india-vs-new-zealand-3rd-odi-indore" [ref=e479]
+                - generic [ref=e480]: India vs New Zealand, 3rd ODI, Indore
+                - generic [ref=e481]: Sun, Jan 18, 2026
+              - separator [ref=e482]
+              - link "india-vs-new-zealand-1st-odi-baroda India vs New Zealand, 1st ODI, Baroda Sun, Jan 11, 2026" [ref=e483] [cursor=pointer]:
+                - /url: /cricket-gallery/6065/india-vs-new-zealand-1st-odi-baroda
+                - img "india-vs-new-zealand-1st-odi-baroda" [ref=e484]
+                - generic [ref=e485]: India vs New Zealand, 1st ODI, Baroda
+                - generic [ref=e486]: Sun, Jan 11, 2026
+              - separator [ref=e487]
+              - link "india-vs-south-africa-2025-2nd-odi-raipur India vs South Africa, 2025 - 2nd ODI, Raipur Wed, Dec 3, 2025" [ref=e488] [cursor=pointer]:
+                - /url: /cricket-gallery/6064/india-vs-south-africa-2025-2nd-odi-raipur
+                - img "india-vs-south-africa-2025-2nd-odi-raipur" [ref=e489]
+                - generic [ref=e490]: India vs South Africa, 2025 - 2nd ODI, Raipur
+                - generic [ref=e491]: Wed, Dec 3, 2025
+              - separator [ref=e492]
+              - link "india-vs-south-africa-2025-1st-odi-ranchi India vs South Africa, 2025 - 1st ODI, Ranchi Sun, Nov 30, 2025" [ref=e493] [cursor=pointer]:
+                - /url: /cricket-gallery/6063/india-vs-south-africa-2025-1st-odi-ranchi
+                - img "india-vs-south-africa-2025-1st-odi-ranchi" [ref=e494]
+                - generic [ref=e495]: India vs South Africa, 2025 - 1st ODI, Ranchi
+                - generic [ref=e496]: Sun, Nov 30, 2025
+            - link "More Photos" [ref=e498] [cursor=pointer]:
+              - /url: /cricket-photo-gallery
+              - button "More Photos" [ref=e499]
+          - generic [ref=e500]:
+            - heading "SCHEDULE" [level=2] [ref=e501]
+            - generic [ref=e502]:
+              - generic [ref=e503]:
+                - generic [ref=e504]: Thailand vs Uzbekistan, 5th Match
+                - generic [ref=e505]:
+                  - text: Today •
+                  - generic [ref=e506]: 5:30 AM GMT
+              - generic [ref=e507]:
+                - generic [ref=e508]: Singapore vs Indonesia, 6th Match
+                - generic [ref=e509]:
+                  - text: Today •
+                  - generic [ref=e510]: 10:30 AM GMT
+              - generic [ref=e511]:
+                - generic [ref=e512]: England vs New Zealand, 3rd Test, Day 1
+                - generic [ref=e513]:
+                  - text: Today •
+                  - generic [ref=e514]: 10:00 AM GMT
+              - generic [ref=e515]:
+                - generic [ref=e516]: Bermuda vs Panama, 7th Match
+                - generic [ref=e517]:
+                  - text: Today •
+                  - generic [ref=e518]: 1:30 PM GMT
+              - generic [ref=e519]:
+                - generic [ref=e520]: Bahamas vs Brazil, 8th Match
+                - generic [ref=e521]:
+                  - text: Today •
+                  - generic [ref=e522]: 6:00 PM GMT
+              - generic [ref=e523]:
+                - generic [ref=e524]: West Indies vs Sri Lanka, 1st Test, Day 1
+                - generic [ref=e525]:
+                  - text: Today •
+                  - generic [ref=e526]: 2:00 PM GMT
+            - generic [ref=e527]:
+              - generic [ref=e528]:
+                - generic [ref=e529]: TBC vs TBC, 3rd Place Play-off
+                - generic [ref=e530]:
+                  - text: Tomorrow •
+                  - generic [ref=e531]: 5:30 AM GMT
+              - generic [ref=e532]:
+                - generic [ref=e533]: TBC vs TBC, Final
+                - generic [ref=e534]:
+                  - text: Tomorrow •
+                  - generic [ref=e535]: 10:30 AM GMT
+              - generic [ref=e536]:
+                - generic [ref=e537]: Luxembourg vs Serbia, 1st Match
+                - generic [ref=e538]:
+                  - text: Tomorrow •
+                  - generic [ref=e539]: 9:00 AM GMT
+              - generic [ref=e540]:
+                - generic [ref=e541]: Czech Republic vs Luxembourg, 2nd Match
+                - generic [ref=e542]:
+                  - text: Tomorrow •
+                  - generic [ref=e543]: 1:00 PM GMT
+              - generic [ref=e544]:
+                - generic [ref=e545]: England vs New Zealand, 3rd Test, Day 2
+                - generic [ref=e546]:
+                  - text: Tomorrow •
+                  - generic [ref=e547]: 10:00 AM GMT
+              - generic [ref=e548]:
+                - generic [ref=e549]: Ireland vs India, 1st T20I
+                - generic [ref=e550]:
+                  - text: Tomorrow •
+                  - generic [ref=e551]: 12:30 PM GMT
+              - generic [ref=e552]:
+                - generic [ref=e553]: West Indies vs Sri Lanka, 1st Test, Day 2
+                - generic [ref=e554]:
+                  - text: Tomorrow •
+                  - generic [ref=e555]: 2:00 PM GMT
+            - generic [ref=e556]:
+              - generic [ref=e557]:
+                - generic [ref=e558]: Czech Republic vs Serbia, 3rd Match
+                - generic [ref=e559]:
+                  - text: Sat, Jun 27 •
+                  - generic [ref=e560]: 9:00 AM GMT
+              - generic [ref=e561]:
+                - generic [ref=e562]: Luxembourg vs Serbia, 4th Match
+                - generic [ref=e563]:
+                  - text: Sat, Jun 27 •
+                  - generic [ref=e564]: 1:00 PM GMT
+              - generic [ref=e565]:
+                - generic [ref=e566]: England vs New Zealand, 3rd Test, Day 3
+                - generic [ref=e567]:
+                  - text: Sat, Jun 27 •
+                  - generic [ref=e568]: 10:00 AM GMT
+              - generic [ref=e569]:
+                - generic [ref=e570]: Hungary vs Austria, 1st T20I
+                - generic [ref=e571]:
+                  - text: Sat, Jun 27 •
+                  - generic [ref=e572]: 12:30 PM GMT
+              - generic [ref=e573]:
+                - generic [ref=e574]: Bahamas vs Brazil, 9th Match
+                - generic [ref=e575]:
+                  - text: Sat, Jun 27 •
+                  - generic [ref=e576]: 1:30 PM GMT
+              - generic [ref=e577]:
+                - generic [ref=e578]: Bermuda vs Bahamas, 10th Match
+                - generic [ref=e579]:
+                  - text: Sat, Jun 27 •
+                  - generic [ref=e580]: 6:00 PM GMT
+              - generic [ref=e581]:
+                - generic [ref=e582]: West Indies vs Sri Lanka, 1st Test, Day 3
+                - generic [ref=e583]:
+                  - text: Sat, Jun 27 •
+                  - generic [ref=e584]: 2:00 PM GMT
+            - generic [ref=e585]:
+              - generic [ref=e586]:
+                - generic [ref=e587]: Hungary vs Austria, 2nd T20I
+                - generic [ref=e588]:
+                  - text: Sun, Jun 28 •
+                  - generic [ref=e589]: 7:00 AM GMT
+              - generic [ref=e590]:
+                - generic [ref=e591]: Hungary vs Austria, 3rd T20I
+                - generic [ref=e592]:
+                  - text: Sun, Jun 28 •
+                  - generic [ref=e593]: 11:30 AM GMT
+              - generic [ref=e594]:
+                - generic [ref=e595]: Zimbabwe vs Bangladesh, One-off Test, Day 1
+                - generic [ref=e596]:
+                  - text: Sun, Jun 28 •
+                  - generic [ref=e597]: 8:00 AM GMT
+              - generic [ref=e598]:
+                - generic [ref=e599]: Czech Republic vs Luxembourg, 5th Match
+                - generic [ref=e600]:
+                  - text: Sun, Jun 28 •
+                  - generic [ref=e601]: 9:00 AM GMT
+              - generic [ref=e602]:
+                - generic [ref=e603]: Czech Republic vs Serbia, 6th Match
+                - generic [ref=e604]:
+                  - text: Sun, Jun 28 •
+                  - generic [ref=e605]: 1:00 PM GMT
+              - generic [ref=e606]:
+                - generic [ref=e607]: England vs New Zealand, 3rd Test, Day 4
+                - generic [ref=e608]:
+                  - text: Sun, Jun 28 •
+                  - generic [ref=e609]: 10:00 AM GMT
+              - generic [ref=e610]:
+                - generic [ref=e611]: Ireland vs India, 2nd T20I
+                - generic [ref=e612]:
+                  - text: Sun, Jun 28 •
+                  - generic [ref=e613]: 12:30 PM GMT
+              - generic [ref=e614]:
+                - generic [ref=e615]: West Indies vs Sri Lanka, 1st Test, Day 4
+                - generic [ref=e616]:
+                  - text: Sun, Jun 28 •
+                  - generic [ref=e617]: 2:00 PM GMT
+            - generic [ref=e618]:
+              - generic [ref=e619]:
+                - generic [ref=e620]: Zimbabwe vs Bangladesh, One-off Test, Day 2
+                - generic [ref=e621]:
+                  - text: Mon, Jun 29 •
+                  - generic [ref=e622]: 8:00 AM GMT
+              - generic [ref=e623]:
+                - generic [ref=e624]: England vs New Zealand, 3rd Test, Day 5
+                - generic [ref=e625]:
+                  - text: Mon, Jun 29 •
+                  - generic [ref=e626]: 10:00 AM GMT
+              - generic [ref=e627]:
+                - generic [ref=e628]: West Indies vs Sri Lanka, 1st Test, Day 5
+                - generic [ref=e629]:
+                  - text: Mon, Jun 29 •
+                  - generic [ref=e630]: 2:00 PM GMT
+            - generic [ref=e632]:
+              - generic [ref=e633]: Zimbabwe vs Bangladesh, One-off Test, Day 3
+              - generic [ref=e634]:
+                - text: Tue, Jun 30 •
+                - generic [ref=e635]: 8:00 AM GMT
+            - generic [ref=e636]:
+              - generic [ref=e637]:
+                - generic [ref=e638]: Sweden vs Portugal, 1st T20I
+                - generic [ref=e639]:
+                  - text: Wed, Jul 1 •
+                  - generic [ref=e640]: 7:30 AM GMT
+              - generic [ref=e641]:
+                - generic [ref=e642]: Sweden vs Portugal, 2nd T20I
+                - generic [ref=e643]:
+                  - text: Wed, Jul 1 •
+                  - generic [ref=e644]: 12:00 PM GMT
+              - generic [ref=e645]:
+                - generic [ref=e646]: Zimbabwe vs Bangladesh, One-off Test, Day 4
+                - generic [ref=e647]:
+                  - text: Wed, Jul 1 •
+                  - generic [ref=e648]: 8:00 AM GMT
+              - generic [ref=e649]:
+                - generic [ref=e650]: England vs India, 1st T20I
+                - generic [ref=e651]:
+                  - text: Wed, Jul 1 •
+                  - generic [ref=e652]: 4:30 PM GMT
+            - link "More Matches" [ref=e653] [cursor=pointer]:
+              - /url: /cricket-schedule/upcoming-series/international
+              - button "More Matches" [ref=e654]
+        - generic [ref=e657]:
+          - generic [ref=e658]:
+            - generic [ref=e659]: WOMEN'S T20 WORLD CUP, 2026
+            - link "unsettled-india-look-to-keep-campaign-alive-in-manchester" [ref=e660] [cursor=pointer]:
+              - /url: /cricket-news/139301/unsettled-india-look-to-keep-campaign-alive-in-manchester
+              - img "unsettled-india-look-to-keep-campaign-alive-in-manchester" [ref=e661]
+            - link "Unsettled India look to keep campaign alive in Manchester" [ref=e662] [cursor=pointer]:
+              - /url: /cricket-news/139301/unsettled-india-look-to-keep-campaign-alive-in-manchester
+            - generic [ref=e663]: Harmanpreet Kaur's side return to Old Trafford looking to kickstart another World Cup comeback, knowing another slip-up against Bangladesh could prove costly
+            - generic [ref=e664]:
+              - 'link "Scenarios: India''s qualification path complicated by loss to South Africa" [ref=e665] [cursor=pointer]':
+                - /url: /cricket-news/139286/scenarios-indias-qualification-path-complicated-by-loss-to-south-africa
+                - generic [ref=e666]: "Scenarios: India's qualification path complicated by loss to South Africa"
+              - 'link "We got out of same situation last year: Shafali Verma" [ref=e667] [cursor=pointer]':
+                - /url: /cricket-news/139307/we-got-out-of-same-situation-last-year-shafali-verma
+                - generic [ref=e668]: "We got out of same situation last year: Shafali Verma"
+              - link "A pace problem India can no longer ignore" [ref=e669] [cursor=pointer]:
+                - /url: /cricket-news/139309/a-pace-problem-india-can-no-longer-ignore
+                - generic [ref=e670]: A pace problem India can no longer ignore
+          - separator [ref=e672]
+          - generic [ref=e677]:
+            - generic [ref=e678]:
+              - generic:
+                - link "About Taboola recommendations (opens dialog)" [ref=e680] [cursor=pointer]:
+                  - /url: "https://popup.taboola.com/en/?template=colorbox&utm_source=cricbuzz-cricbuzzcom&utm_medium=referral&utm_content=thumbnails-mid:Mid Home Thumbnails 1:"
+                  - text: by Taboola
+                - 'link "Sponsored: learn about this recommendation (opens dialog)" [ref=e682] [cursor=pointer]':
+                  - /url: "https://popup.taboola.com/en/?template=colorbox&utm_source=cricbuzz-cricbuzzcom&utm_medium=referral&utm_content=thumbnails-mid:Mid Home Thumbnails 1:"
+                  - text: Sponsored Links
+              - heading "You May Like" [level=3] [ref=e683]
+            - generic [ref=e685]:
+              - generic:
+                - generic [ref=e686] [cursor=pointer]:
+                  - link "Image for Taboola Advertising Unit" [ref=e687]:
+                    - /url: https://www.iforex.in/landing_pages/br1/hi/DoubleYourBalance
+                    - img "Image for Taboola Advertising Unit" [ref=e689]
+                  - link "Start Forex Trading. Get a 100% Welcome Bonus LFind out why you should join iFOREX, a regulated broker with over 25 years of experience. Open your iFOREX account and enjoy a 100% Welcome Bonus. Sign up today! iFOREX in Taboola advertising section Sign Up" [ref=e691]:
+                    - /url: https://www.iforex.in/landing_pages/br1/hi/DoubleYourBalance
+                    - generic [ref=e692]:
+                      - link "Start Forex Trading. Get a 100% Welcome Bonus" [ref=e693]
+                      - generic [ref=e694]: LFind out why you should join iFOREX, a regulated broker with over 25 years of experience. Open your iFOREX account and enjoy a 100% Welcome Bonus. Sign up today!
+                      - link "iFOREX in Taboola advertising section" [ref=e695]: iFOREX
+                      - button "Sign Up" [ref=e697]
+                - generic [ref=e698] [cursor=pointer]:
+                  - link "Image for Taboola Advertising Unit" [ref=e699]:
+                    - /url: https://warthunder.com/play4free
+                    - img "Image for Taboola Advertising Unit" [ref=e701]
+                  - link "Play War Thunder now for free Fight in over 2000 unique and authentic Vehicles. Fight on Land, on Water and in the Air. Join the most comprehensive vehicular combat game. Over 2000 tanks, ships and aircraft. War Thunder in Taboola advertising section Play Now" [ref=e703]:
+                    - /url: https://warthunder.com/play4free
+                    - generic [ref=e704]:
+                      - link "Play War Thunder now for free" [ref=e705]
+                      - generic [ref=e706]: Fight in over 2000 unique and authentic Vehicles. Fight on Land, on Water and in the Air. Join the most comprehensive vehicular combat game. Over 2000 tanks, ships and aircraft.
+                      - link "War Thunder in Taboola advertising section" [ref=e707]: War Thunder
+                      - button "Play Now" [ref=e709]
+          - generic [ref=e710]:
+            - generic [ref=e711]: INDIA TOUR OF IRELAND, 2026
+            - link "a-tale-of-two-potential-debuts" [ref=e712] [cursor=pointer]:
+              - /url: /cricket-news/139303/a-tale-of-two-potential-debuts
+              - img "a-tale-of-two-potential-debuts" [ref=e713]
+            - link "A tale of two potential debuts" [ref=e714] [cursor=pointer]:
+              - /url: /cricket-news/139303/a-tale-of-two-potential-debuts
+            - generic [ref=e715]: While anticipation builds around Vaibhav Sooryavanshi's potential India debut, India-born left-arm seamer Jai Moondra could make his international bow for Ireland in Belfast
+            - generic [ref=e716]:
+              - link "Jasprit Bumrah, Virat Kohli named in squad for England ODIs" [ref=e717] [cursor=pointer]:
+                - /url: /cricket-news/139255/jasprit-bumrah-virat-kohli-named-in-squad-for-england-odis
+                - generic [ref=e718]: Jasprit Bumrah, Virat Kohli named in squad for England ODIs
+              - 'link "The Hardik Pandya conundrum: Injured, dropped, or not in plans?" [ref=e719] [cursor=pointer]':
+                - /url: /cricket-news/139274/the-hardik-pandya-conundrum-injured-dropped-or-not-in-plans
+                - generic [ref=e720]: "The Hardik Pandya conundrum: Injured, dropped, or not in plans?"
+              - link "Nitish Reddy out of Ireland and England T20Is with quadriceps injury" [ref=e721] [cursor=pointer]:
+                - /url: /cricket-news/139285/nitish-reddy-out-of-ireland-and-england-t20is-with-quadriceps-injury
+                - generic [ref=e722]: Nitish Reddy out of Ireland and England T20Is with quadriceps injury
+          - separator [ref=e724]
+          - generic [ref=e725]:
+            - generic [ref=e726]: BATTING OVERHAUL PLANS
+            - link "lsgs-batting-revamp-gathers-pace-with-jayakumar-set-to-join-as-coach" [ref=e727] [cursor=pointer]:
+              - /url: /cricket-news/139292/lsgs-batting-revamp-gathers-pace-with-jayakumar-set-to-join-as-coach
+              - img "lsgs-batting-revamp-gathers-pace-with-jayakumar-set-to-join-as-coach" [ref=e728]
+            - link "LSG's batting revamp gathers pace with Jayakumar set to join as coach" [ref=e729] [cursor=pointer]:
+              - /url: /cricket-news/139292/lsgs-batting-revamp-gathers-pace-with-jayakumar-set-to-join-as-coach
+            - generic [ref=e730]: The franchise is also planning to send a group of Indian batters to Perth, where they will train under head coach Justin Langer
+            - link "DC and LSG complete Pant-Kuldeep trade ahead of IPL 2027" [ref=e732] [cursor=pointer]:
+              - /url: /cricket-news/139287/dc-and-lsg-complete-pant-kuldeep-trade-ahead-of-ipl-2027
+              - generic [ref=e733]: DC and LSG complete Pant-Kuldeep trade ahead of IPL 2027
+          - separator [ref=e735]
+          - generic [ref=e736]:
+            - generic [ref=e737]: WOMEN'S T20 WORLD CUP, 2026
+            - link "clinical-england-book-semifinal-spot" [ref=e738] [cursor=pointer]:
+              - /url: /cricket-news/139306/clinical-england-book-semifinal-spot
+              - img "clinical-england-book-semifinal-spot" [ref=e739]
+            - link "Clinical England book semifinal spot" [ref=e740] [cursor=pointer]:
+              - /url: /cricket-news/139306/clinical-england-book-semifinal-spot
+            - generic [ref=e741]: West Indies suffered their first loss of the tournament as they were easily brushed aside by 38 runs
+          - separator [ref=e743]
+          - generic [ref=e744]:
+            - generic [ref=e745]: UNDERSTATED EXCELLENCE
+            - link "the-unassuming-greatness-of-matt-henry" [ref=e746] [cursor=pointer]:
+              - /url: /cricket-news/139290/the-unassuming-greatness-of-matt-henry
+              - img "the-unassuming-greatness-of-matt-henry" [ref=e747]
+            - link "The unassuming greatness of Matt Henry" [ref=e748] [cursor=pointer]:
+              - /url: /cricket-news/139290/the-unassuming-greatness-of-matt-henry
+            - generic [ref=e749]: After waiting in the fringes for the first six years of his Test career, Henry has morphed into a bankable leader of New Zealand's attack and one of the world's most elite pacers today
+          - separator [ref=e751]
+          - generic [ref=e752]:
+            - generic [ref=e753]: NEW ZEALAND TOUR OF ENGLAND, 2026
+            - link "stokes-apologises-to-teammates-after-nightclub-controversy" [ref=e754] [cursor=pointer]:
+              - /url: /cricket-news/139302/stokes-apologises-to-teammates-after-nightclub-controversy
+              - img "stokes-apologises-to-teammates-after-nightclub-controversy" [ref=e755]
+            - link "Stokes apologises to teammates after nightclub controversy" [ref=e756] [cursor=pointer]:
+              - /url: /cricket-news/139302/stokes-apologises-to-teammates-after-nightclub-controversy
+            - generic [ref=e757]: Ben Stokes said that one of his first acts on returning as England captain was to apologise to his teammates, admitting the nightclub controversy affected the squad, debutants and Joe Root
+            - generic [ref=e758]:
+              - link "Cricket Regulator takes no further action against Stokes, Atkinson" [ref=e759] [cursor=pointer]:
+                - /url: /cricket-news/139278/cricket-regulator-takes-no-further-action-against-stokes-atkinson
+                - generic [ref=e760]: Cricket Regulator takes no further action against Stokes, Atkinson
+              - link "England fined and docked 12 WTC points for slow overrate in the Oval Test" [ref=e761] [cursor=pointer]:
+                - /url: /cricket-news/139271/england-fined-and-docked-12-wtc-points-for-slow-overrate-in-the-oval-test
+                - generic [ref=e762]: England fined and docked 12 WTC points for slow overrate in the Oval Test
+              - link "Stokes, Atkinson among four changes to England XI for Trent Bridge Test" [ref=e763] [cursor=pointer]:
+                - /url: /cricket-news/139291/stokes-atkinson-among-four-changes-to-england-xi-for-trent-bridge-test
+                - generic [ref=e764]: Stokes, Atkinson among four changes to England XI for Trent Bridge Test
+          - separator [ref=e766]
+          - generic [ref=e767]:
+            - generic [ref=e768]: MAJOR LEAGUE CRICKET
+            - link "how-seattle-orcas-turned-a-missed-airport-pick-up-into-ai-revolution" [ref=e769] [cursor=pointer]:
+              - /url: /cricket-news/139308/how-seattle-orcas-turned-a-missed-airport-pick-up-into-ai-revolution
+              - img "how-seattle-orcas-turned-a-missed-airport-pick-up-into-ai-revolution" [ref=e770]
+            - link "How Seattle Orcas turned a missed airport pick-up into AI revolution" [ref=e771] [cursor=pointer]:
+              - /url: /cricket-news/139308/how-seattle-orcas-turned-a-missed-airport-pick-up-into-ai-revolution
+            - generic [ref=e772]: What makes Yorka particularly intriguing is that it manages the entire player lifecycle. From the moment a player is signed until the day he leaves the tournament
+            - link "Bowlers rescue TSK after batting wobble" [ref=e774] [cursor=pointer]:
+              - /url: /cricket-news/139310/bowlers-rescue-tsk-after-batting-wobble
+              - generic [ref=e775]: Bowlers rescue TSK after batting wobble
+          - separator [ref=e777]
+          - generic [ref=e778]:
+            - generic [ref=e779]: WOMEN'S T20 WORLD CUP 2026
+            - link "ellyse-perry-torments-pakistan-with-both-bat-and-ball" [ref=e780] [cursor=pointer]:
+              - /url: /cricket-news/139297/ellyse-perry-torments-pakistan-with-both-bat-and-ball
+              - img "ellyse-perry-torments-pakistan-with-both-bat-and-ball" [ref=e781]
+            - link "Ellyse Perry torments Pakistan, with both bat and ball" [ref=e782] [cursor=pointer]:
+              - /url: /cricket-news/139297/ellyse-perry-torments-pakistan-with-both-bat-and-ball
+            - generic [ref=e783]: After smashing a 48-ball 71, the star all-rounder picked two wickets in an over as Australia won big
+          - separator [ref=e785]
+          - generic [ref=e786]:
+            - generic [ref=e787]: STAYING THE COURSE
+            - link "fleming-to-continue-at-csk-despite-clamour-for-removal" [ref=e788] [cursor=pointer]:
+              - /url: /cricket-news/139282/fleming-to-continue-at-csk-despite-clamour-for-removal
+              - img "fleming-to-continue-at-csk-despite-clamour-for-removal" [ref=e789]
+            - link "Fleming to continue at CSK despite clamour for removal" [ref=e790] [cursor=pointer]:
+              - /url: /cricket-news/139282/fleming-to-continue-at-csk-despite-clamour-for-removal
+            - generic [ref=e791]: The development is a reaffirmation of MS Dhoni's sway over CSK affairs as the franchise is set to renew the contract of the New Zealander
+          - separator [ref=e793]
+          - generic [ref=e794]:
+            - generic [ref=e795]: IPL OFF-SEASON
+            - link "rasikh-salam-i-realised-if-your-yorker-isnt-perfect-you-cant-survive-in-the-ipl" [ref=e796] [cursor=pointer]:
+              - /url: /cricket-news/139226/rasikh-salam-i-realised-if-your-yorker-isnt-perfect-you-cant-survive-in-the-ipl
+              - img "rasikh-salam-i-realised-if-your-yorker-isnt-perfect-you-cant-survive-in-the-ipl" [ref=e797]
+            - 'link "Rasikh Salam: I realised if your yorker isn''t perfect, you can''t survive in the IPL" [ref=e798] [cursor=pointer]':
+              - /url: /cricket-news/139226/rasikh-salam-i-realised-if-your-yorker-isnt-perfect-you-cant-survive-in-the-ipl
+            - generic [ref=e799]: In an exclusive chat, the pacer opens up about taking to his 'new role' at RCB, growing in the company of Bhuvneshwar and Hazlewood, honing his variations, perfecting his yorkers and a lot more
+          - separator [ref=e801]
+          - generic [ref=e802]:
+            - generic [ref=e803]: WOMEN'S T20 WORLD CUP, 2026
+            - link "athapaththus-statement-ton-powers-sri-lankas-rout-of-ireland" [ref=e804] [cursor=pointer]:
+              - /url: /cricket-news/139294/athapaththus-statement-ton-powers-sri-lankas-rout-of-ireland
+              - img "athapaththus-statement-ton-powers-sri-lankas-rout-of-ireland" [ref=e805]
+            - link "Athapaththu's statement ton powers Sri Lanka's rout of Ireland" [ref=e806] [cursor=pointer]:
+              - /url: /cricket-news/139294/athapaththus-statement-ton-powers-sri-lankas-rout-of-ireland
+            - generic [ref=e807]: Two days after her emotional statement following the defeat to West Indies, the Sri Lankan skipper responded in style to keep Sri Lanka's semifinal chances alive
+            - generic [ref=e808]:
+              - 'link "''I think I''m a failure as a captain'': Athapaththu distraught after loss to West Indies" [ref=e809] [cursor=pointer]':
+                - /url: /cricket-news/139272/i-think-im-a-failure-as-a-captain-athapaththu-distraught-after-loss-to-west-indies
+                - generic [ref=e810]: "'I think I'm a failure as a captain': Athapaththu distraught after loss to West Indies"
+              - link "Report / Sharp, Halliday rescue New Zealand to keep semifinal hopes alive" [ref=e811] [cursor=pointer]:
+                - /url: /cricket-news/139288/sharp-halliday-rescue-new-zealand-to-keep-semifinal-hopes-alive
+                - generic [ref=e812]:
+                  - generic [ref=e813]: Report /
+                  - text: Sharp, Halliday rescue New Zealand to keep semifinal hopes alive
+          - separator [ref=e815]
+          - generic [ref=e816]:
+            - generic [ref=e817]: WOMEN'S T20 WORLD CUP, 2026
+            - link "south-africa-hope-to-avoid-male-counterparts-fate" [ref=e818] [cursor=pointer]:
+              - /url: /cricket-news/139304/south-africa-hope-to-avoid-male-counterparts-fate
+              - img "south-africa-hope-to-avoid-male-counterparts-fate" [ref=e819]
+            - link "South Africa hope to avoid male counterparts' fate" [ref=e820] [cursor=pointer]:
+              - /url: /cricket-news/139304/south-africa-hope-to-avoid-male-counterparts-fate
+            - generic [ref=e821]: South Africa have met Netherlands eight times across white-ball games, and won each of them
+          - separator [ref=e823]
+          - generic [ref=e824]:
+            - generic [ref=e825]: SQUAD ANNOUNCEMENT
+            - link "ngarava-to-lead-zimbabwe-in-one-off-test-against-bangladesh" [ref=e826] [cursor=pointer]:
+              - /url: /cricket-news/139289/ngarava-to-lead-zimbabwe-in-one-off-test-against-bangladesh
+              - img "ngarava-to-lead-zimbabwe-in-one-off-test-against-bangladesh" [ref=e827]
+            - link "Ngarava to lead Zimbabwe in one-off Test against Bangladesh" [ref=e828] [cursor=pointer]:
+              - /url: /cricket-news/139289/ngarava-to-lead-zimbabwe-in-one-off-test-against-bangladesh
+            - generic [ref=e829]: Innocent Kaia and Graeme Cremer are among five players who have earned a Test recall
+          - separator [ref=e831]
+          - generic [ref=e832]:
+            - generic [ref=e833]: SQUAD ANNOUNCEMENT
+            - link "james-coles-receives-maiden-england-call-up-for-india-t20is" [ref=e834] [cursor=pointer]:
+              - /url: /cricket-news/139280/james-coles-receives-maiden-england-call-up-for-india-t20is
+              - img "james-coles-receives-maiden-england-call-up-for-india-t20is" [ref=e835]
+            - link "James Coles receives maiden England call-up for India T20Is" [ref=e836] [cursor=pointer]:
+              - /url: /cricket-news/139280/james-coles-receives-maiden-england-call-up-for-india-t20is
+            - generic [ref=e837]: In 61 T20 innings, the 21-year-old Coles has scored 1373 runs at an average of 28.60 with a strike rate of 146.37, and has seven half-centuries to his name
+          - separator [ref=e839]
+          - generic [ref=e840]:
+            - generic [ref=e841]: TUCKER TAKES CHARGE
+            - link "lorcan-tucker-named-irelands-t20-captain" [ref=e842] [cursor=pointer]:
+              - /url: /cricket-news/139279/lorcan-tucker-named-irelands-t20-captain
+              - img "lorcan-tucker-named-irelands-t20-captain" [ref=e843]
+            - link "Lorcan Tucker named Ireland's T20 captain" [ref=e844] [cursor=pointer]:
+              - /url: /cricket-news/139279/lorcan-tucker-named-irelands-t20-captain
+            - generic [ref=e845]: The wicketkeeper-batter will lead a 14-man squad against India as part of his first assignment
+          - separator [ref=e847]
+          - generic [ref=e848]:
+            - generic [ref=e849]: THE MAKING OF A LEGEND
+            - link "mushfiqur-credits-former-trainer-karppinen-for-transforming-his-work-ethic" [ref=e850] [cursor=pointer]:
+              - /url: /cricket-news/139298/mushfiqur-credits-former-trainer-karppinen-for-transforming-his-work-ethic
+              - img "mushfiqur-credits-former-trainer-karppinen-for-transforming-his-work-ethic" [ref=e851]
+            - link "Mushfiqur credits former trainer Karppinen for transforming his work ethic" [ref=e852] [cursor=pointer]:
+              - /url: /cricket-news/139298/mushfiqur-credits-former-trainer-karppinen-for-transforming-his-work-ethic
+            - generic [ref=e853]: Heaping praise on Karppinen, the Bangladesh legend said that "nobody like him ever came", admitting that he still follows his advice
+            - link "Mario Villavarayan set to return to BCB as head of rehab center" [ref=e855] [cursor=pointer]:
+              - /url: /cricket-news/139293/mario-villavarayan-set-to-return-to-bcb-as-head-of-rehab-center
+              - generic [ref=e856]: Mario Villavarayan set to return to BCB as head of rehab center
+          - separator [ref=e858]
+          - generic [ref=e859]:
+            - generic [ref=e860]: MOTHERHOOD SUPPORT
+            - link "icc-launches-post-pregnancy-guidelines-for-female-players-return-to-top-level-cricket" [ref=e861] [cursor=pointer]:
+              - /url: /cricket-news/139276/icc-launches-post-pregnancy-guidelines-for-female-players-return-to-top-level-cricket
+              - img "icc-launches-post-pregnancy-guidelines-for-female-players-return-to-top-level-cricket" [ref=e862]
+            - link "ICC launches post-pregnancy guidelines for female players' return to top-level cricket" [ref=e863] [cursor=pointer]:
+              - /url: /cricket-news/139276/icc-launches-post-pregnancy-guidelines-for-female-players-return-to-top-level-cricket
+            - generic [ref=e864]: At the centre of the framework is a six-stage return-to-play model - Ready, Review, Restore, Recondition, Return and Refine
+          - separator [ref=e866]
+          - generic [ref=e867]:
+            - generic [ref=e868]: AT THE TOP
+            - link "kieron-pollard-the-new-king-of-t20-runs" [ref=e869] [cursor=pointer]:
+              - /url: /cricket-news/139254/kieron-pollard-the-new-king-of-t20-runs
+              - img "kieron-pollard-the-new-king-of-t20-runs" [ref=e870]
+            - link "Kieron Pollard - The new king of T20 runs" [ref=e871] [cursor=pointer]:
+              - /url: /cricket-news/139254/kieron-pollard-the-new-king-of-t20-runs
+            - generic [ref=e872]: The numbers behind Kieron Pollard's rise to the top of T20 cricket, ending Chris Gayle's decade-long reign as the format's leading run-scorer
+            - link "Rovman Powell's six-hitting spree headlines LAKR's dominant win" [ref=e874] [cursor=pointer]:
+              - /url: /cricket-news/139269/rovman-powells-six-hitting-spree-headlines-lakrs-dominant-win
+              - generic [ref=e875]: Rovman Powell's six-hitting spree headlines LAKR's dominant win
+          - separator [ref=e877]
+          - generic [ref=e878]:
+            - generic [ref=e879]: MLC 2026
+            - link "mlcs-nicest-guy-has-crickets-nastiest-off-cutter" [ref=e880] [cursor=pointer]:
+              - /url: /cricket-news/139296/mlcs-nicest-guy-has-crickets-nastiest-off-cutter
+              - img "mlcs-nicest-guy-has-crickets-nastiest-off-cutter" [ref=e881]
+            - link "MLC's nicest guy has cricket's nastiest off-cutter" [ref=e882] [cursor=pointer]:
+              - /url: /cricket-news/139296/mlcs-nicest-guy-has-crickets-nastiest-off-cutter
+            - generic [ref=e883]: In just 24 overs across T20 cricket this year, Shadley van Schalkwyk has claimed 17 wickets
+          - separator [ref=e885]
+          - generic [ref=e886]:
+            - generic [ref=e887]: MLC 2026
+            - link "boult-bosch-and-pooran-hand-mi-new-york-first-points" [ref=e888] [cursor=pointer]:
+              - /url: /cricket-news/139270/boult-bosch-and-pooran-hand-mi-new-york-first-points
+              - img "boult-bosch-and-pooran-hand-mi-new-york-first-points" [ref=e889]
+            - link "Boult, Bosch and Pooran hand MI New York first points" [ref=e890] [cursor=pointer]:
+              - /url: /cricket-news/139270/boult-bosch-and-pooran-hand-mi-new-york-first-points
+            - generic [ref=e891]: Bosch and Boult shared seven wickets between them, before Pooran steered the chase to set up MI New York's first win
+            - link "Rovman Powell's six-hitting spree headlines LAKR's dominant win" [ref=e893] [cursor=pointer]:
+              - /url: /cricket-news/139269/rovman-powells-six-hitting-spree-headlines-lakrs-dominant-win
+              - generic [ref=e894]: Rovman Powell's six-hitting spree headlines LAKR's dominant win
+          - separator [ref=e896]
+          - generic [ref=e897]:
+            - generic [ref=e898]: MLC 2026
+            - link "nandre-burger-out-of-mlc-2026" [ref=e899] [cursor=pointer]:
+              - /url: /cricket-news/139299/nandre-burger-out-of-mlc-2026
+              - img "nandre-burger-out-of-mlc-2026" [ref=e900]
+            - link "Nandre Burger out of MLC 2026" [ref=e901] [cursor=pointer]:
+              - /url: /cricket-news/139299/nandre-burger-out-of-mlc-2026
+            - generic [ref=e902]: The South African will leave the tournament for a "prolonged period of rest and rehabilitation" after scans revealed a pre-existing stress reaction to the back
+        - generic [ref=e905]:
+          - generic [ref=e907]:
+            - heading "FEATURED VIDEOS" [level=2] [ref=e908]
+            - generic [ref=e909]:
+              - link "mcgrath-or-zaheer-the-greatest-odi-bowler-of-all-time 2:09 McGrath or Zaheer? The greatest ODI bowler of all time?" [ref=e911] [cursor=pointer]:
+                - /url: /cricket-videos/196751/mcgrath-or-zaheer-the-greatest-odi-bowler-of-all-time
+                - generic [ref=e912]:
+                  - generic [ref=e913]:
+                    - img "mcgrath-or-zaheer-the-greatest-odi-bowler-of-all-time" [ref=e915]
+                    - generic [ref=e916]: 2:09
+                  - heading "McGrath or Zaheer? The greatest ODI bowler of all time?" [level=4] [ref=e920]
+              - link "virat-or-rohit-indias-best-odi-batter 1:41 Virat or Rohit? India's best ODI batter?" [ref=e922] [cursor=pointer]:
+                - /url: /cricket-videos/196673/virat-or-rohit-indias-best-odi-batter
+                - generic [ref=e923]:
+                  - generic [ref=e924]:
+                    - img "virat-or-rohit-indias-best-odi-batter" [ref=e926]
+                    - generic [ref=e927]: 1:41
+                  - heading "Virat or Rohit? India's best ODI batter?" [level=4] [ref=e931]
+              - 'link "ipl-pant-back-to-delhi-kuldeep-to-lucknow-who-gains-more 5:10 IPL: Pant back to Delhi! Kuldeep to Lucknow! Who gains more?" [ref=e933] [cursor=pointer]':
+                - /url: /cricket-videos/195979/ipl-pant-back-to-delhi-kuldeep-to-lucknow-who-gains-more
+                - generic [ref=e934]:
+                  - generic [ref=e935]:
+                    - img "ipl-pant-back-to-delhi-kuldeep-to-lucknow-who-gains-more" [ref=e937]
+                    - generic [ref=e938]: 5:10
+                  - 'heading "IPL: Pant back to Delhi! Kuldeep to Lucknow! Who gains more?" [level=4] [ref=e942]'
+            - link "More Videos" [ref=e944] [cursor=pointer]:
+              - /url: /cricket-videos
+              - button "More Videos" [ref=e945]
+          - generic [ref=e946]:
+            - generic [ref=e947]:
+              - heading "SPECIALS" [level=2] [ref=e948]
+              - generic [ref=e949]:
+                - generic [ref=e950]:
+                  - 'link "ipl-in-2026-the-league-that-begins-before-the-first-ball IPL in 2026: The league that begins before the first ball" [ref=e951] [cursor=pointer]':
+                    - /url: /cricket-news/138161/ipl-in-2026-the-league-that-begins-before-the-first-ball
+                    - img "ipl-in-2026-the-league-that-begins-before-the-first-ball" [ref=e953]
+                    - generic [ref=e954]: "IPL in 2026: The league that begins before the first ball"
+                  - generic [ref=e955]: IPL 2026 opens with billion-dollar valuations, talent forged by the league and a nation completely hooked - proof that this league is no longer just cricket, but an ecosystem in itself
+                - generic [ref=e956]:
+                  - 'link "rasikh-salam-i-realised-if-your-yorker-isnt-perfect-you-cant-survive-in-the-ipl Rasikh Salam: I realised if your yorker isn''t perfect, you can''t survive in the IPL" [ref=e957] [cursor=pointer]':
+                    - /url: /cricket-news/139226/rasikh-salam-i-realised-if-your-yorker-isnt-perfect-you-cant-survive-in-the-ipl
+                    - img "rasikh-salam-i-realised-if-your-yorker-isnt-perfect-you-cant-survive-in-the-ipl" [ref=e959]
+                    - generic [ref=e960]: "Rasikh Salam: I realised if your yorker isn't perfect, you can't survive in the IPL"
+                  - generic [ref=e961]: In an exclusive chat, the pacer opens up about taking to his 'new role' at RCB, growing in the company of Bhuvneshwar and Hazlewood, honing his variations, perfecting his yorkers and a lot more
+                - generic [ref=e962]:
+                  - link "how-an-obsessed-shivang-kumar-found-his-niche How an 'obsessed' Shivang Kumar found his niche" [ref=e963] [cursor=pointer]:
+                    - /url: /cricket-news/138739/how-an-obsessed-shivang-kumar-found-his-niche
+                    - img "how-an-obsessed-shivang-kumar-found-his-niche" [ref=e965]
+                    - generic [ref=e966]: How an 'obsessed' Shivang Kumar found his niche
+                  - generic [ref=e967]: Desperate for opportunity at a tough time, Shivang switched from left-arm orthodox to left-arm wrist spin in the hope that it will open up avenues. It did
+                - generic [ref=e968]:
+                  - link "the-arm-that-almost-gave-way-now-lifts-five-in-defiance The arm that almost gave way, now lifts five in defiance" [ref=e969] [cursor=pointer]:
+                    - /url: /cricket-news/138681/the-arm-that-almost-gave-way-now-lifts-five-in-defiance
+                    - img "the-arm-that-almost-gave-way-now-lifts-five-in-defiance" [ref=e971]
+                    - generic [ref=e972]: The arm that almost gave way, now lifts five in defiance
+                  - generic [ref=e973]: After years of injuries, relentless rehab and personal loss, Mohsin Khan's return is a story of career rebuilt and driven by resilience
+                - generic [ref=e974]:
+                  - link "pause-and-play-kartik-tyagis-choice-that-gave-the-sport-back-to-him Pause and play - Kartik Tyagi's choice that gave the sport back to him" [ref=e975] [cursor=pointer]:
+                    - /url: /cricket-news/138369/pause-and-play-kartik-tyagis-choice-that-gave-the-sport-back-to-him
+                    - img "pause-and-play-kartik-tyagis-choice-that-gave-the-sport-back-to-him" [ref=e977]
+                    - generic [ref=e978]: Pause and play - Kartik Tyagi's choice that gave the sport back to him
+                  - generic [ref=e979]: Months in the wilderness and another remodelled action later, Kartik Tyagi is back playing the sport he loves
+                - generic [ref=e980]:
+                  - 'link "inside-pbks-reset-haddin-on-vision-recruitment-and-identity Inside PBKS'' reset: Haddin on vision, recruitment and identity" [ref=e981] [cursor=pointer]':
+                    - /url: /cricket-news/138195/inside-pbks-reset-haddin-on-vision-recruitment-and-identity
+                    - img "inside-pbks-reset-haddin-on-vision-recruitment-and-identity" [ref=e983]
+                    - generic [ref=e984]: "Inside PBKS' reset: Haddin on vision, recruitment and identity"
+                  - generic [ref=e985]: Punjab Kings enjoyed a fabulous IPL 2025 falling at the final hurdle. Brad Haddin breaks down what clicked and how they're building up to this season
+                - generic [ref=e986]:
+                  - link "people-are-seeing-something-in-indian-coaches-now-hemang-badani-and-a-changing-coaching-order 'People are seeing something in Indian coaches now' - Hemang Badani and a changing coaching order" [ref=e987] [cursor=pointer]:
+                    - /url: /cricket-news/138204/people-are-seeing-something-in-indian-coaches-now-hemang-badani-and-a-changing-coaching-order
+                    - img "people-are-seeing-something-in-indian-coaches-now-hemang-badani-and-a-changing-coaching-order" [ref=e989]
+                    - generic [ref=e990]: "'People are seeing something in Indian coaches now' - Hemang Badani and a changing coaching order"
+                  - generic [ref=e991]: An evolving cricketing landscape has coincided with the rise of more coaches from the Indian mainland. Delhi Capitals head coach Badani elaborates what it is like to be an Indian coach going global
+                - generic [ref=e992]:
+                  - link "the-reluctant-headliner-from-nadiad The reluctant headliner from Nadiad" [ref=e993] [cursor=pointer]:
+                    - /url: /cricket-news/137770/the-reluctant-headliner-from-nadiad
+                    - img "the-reluctant-headliner-from-nadiad" [ref=e995]
+                    - generic [ref=e996]: The reluctant headliner from Nadiad
+                  - generic [ref=e997]: A lot has changed for Axar Patel - he's a World Cup winner and India's T20 vice-captain - and yet, at heart, very little has
+            - generic [ref=e1002]:
+              - generic [ref=e1003]:
+                - 'link "Sponsored: learn about this recommendation (opens dialog)" [ref=e1005] [cursor=pointer]':
+                  - /url: "https://popup.taboola.com/en/?template=colorbox&utm_source=cricbuzz-cricbuzzcom&utm_medium=referral&utm_content=thumbnails-rr:Right Home Thumbnails:"
+                  - text: Sponsored Links
+                - heading "You May Like" [level=3] [ref=e1006]
+              - generic [ref=e1008]:
+                - generic:
+                  - generic [ref=e1009] [cursor=pointer]:
+                    - link "Image for Taboola Advertising Unit" [ref=e1010]:
+                      - /url: https://smartcare.sbilife.co.in/epolicy/SmartShieldPlus/UI/PersonalDetailsMinor.aspx
+                      - img "Image for Taboola Advertising Unit" [ref=e1012]
+                    - link "1 Cr Term Plan @ ₹512/m* SBI Life - Smart Shield Plus in Taboola advertising section Get Quote" [ref=e1014]:
+                      - /url: https://smartcare.sbilife.co.in/epolicy/SmartShieldPlus/UI/PersonalDetailsMinor.aspx
+                      - generic [ref=e1015]:
+                        - link "1 Cr Term Plan @ ₹512/m*" [ref=e1016]
+                        - link "SBI Life - Smart Shield Plus in Taboola advertising section" [ref=e1017]: SBI Life - Smart Shield Plus
+                        - button "Get Quote" [ref=e1019]
+                  - generic [ref=e1020] [cursor=pointer]:
+                    - link "Image for Taboola Advertising Unit" [ref=e1021]:
+                      - /url: https://crossout.net/play4free
+                      - img "Image for Taboola Advertising Unit" [ref=e1023]
+                    - link "Shooter Action MMO Check out the new Crossout 2.0 for free. Discover PvP and PvE in our upgraded Action MMO. Countless unique Vehicles, PvE and PvP, Trading. Are you ready? Destroy vehicles your opponent took hours to craft and enjoy. Join now for Free Crossout in Taboola advertising section Play Now" [ref=e1025]:
+                      - /url: https://crossout.net/play4free
+                      - generic [ref=e1026]:
+                        - link "Shooter Action MMO" [ref=e1027]
+                        - generic [ref=e1028]: Check out the new Crossout 2.0 for free. Discover PvP and PvE in our upgraded Action MMO. Countless unique Vehicles, PvE and PvP, Trading. Are you ready? Destroy vehicles your opponent took hours to craft and enjoy. Join now for Free
+                        - link "Crossout in Taboola advertising section" [ref=e1029]: Crossout
+                        - button "Play Now" [ref=e1031]
+                  - generic [ref=e1032] [cursor=pointer]:
+                    - link "Image for Taboola Advertising Unit" [ref=e1033]:
+                      - /url: https://www.icmarkets.com/global/en/trade-indices
+                      - img "Image for Taboola Advertising Unit" [ref=e1035]
+                    - link "Global Indices Are on the Move — Time to Trade! Dow, DAX, FTSE, S&P and more — trade the world’s biggest indices with premium tools, zero commission and fast execution. Trading derivatives involves high risk to your capital. IC in Taboola advertising section Learn More" [ref=e1037]:
+                      - /url: https://www.icmarkets.com/global/en/trade-indices
+                      - generic [ref=e1038]:
+                        - link "Global Indices Are on the Move — Time to Trade!" [ref=e1039]
+                        - generic [ref=e1040]: Dow, DAX, FTSE, S&P and more — trade the world’s biggest indices with premium tools, zero commission and fast execution. Trading derivatives involves high risk to your capital.
+                        - link "IC in Taboola advertising section" [ref=e1041]: IC
+                        - button "Learn More" [ref=e1043]
+                  - generic [ref=e1044] [cursor=pointer]:
+                    - link "Image for Taboola Advertising Unit" [ref=e1045]:
+                      - /url: https://www.grammarly.com/a/india
+                      - img "Image for Taboola Advertising Unit" [ref=e1047]
+                    - 'link "New Pricing: Grammarly''s India Plus Plan Is Available Now Writing is a reflection of you. Grammarly Plus ensures your words are clear, professional, and strong. Grammarly in Taboola advertising section Learn More" [ref=e1049]':
+                      - /url: https://www.grammarly.com/a/india
+                      - generic [ref=e1050]:
+                        - 'link "New Pricing: Grammarly''s India Plus Plan Is Available Now" [ref=e1051]'
+                        - generic [ref=e1052]: Writing is a reflection of you. Grammarly Plus ensures your words are clear, professional, and strong.
+                        - link "Grammarly in Taboola advertising section" [ref=e1053]: Grammarly
+                        - button "Learn More" [ref=e1055]
+                  - generic [ref=e1056] [cursor=pointer]:
+                    - link "Image for Taboola Advertising Unit" [ref=e1057]:
+                      - /url: https://kibuys.net/search/search.php
+                      - img "Image for Taboola Advertising Unit" [ref=e1059]
+                    - link "Looking for High Returns? Search Safe Investment Accounts Grow your money with confidence. Search for top-rated, high-yield savings and investment accounts available now. Kibuys.net in Taboola advertising section Search Now" [ref=e1061]:
+                      - /url: https://kibuys.net/search/search.php
+                      - generic [ref=e1062]:
+                        - link "Looking for High Returns? Search Safe Investment Accounts" [ref=e1063]
+                        - generic [ref=e1064]: Grow your money with confidence. Search for top-rated, high-yield savings and investment accounts available now.
+                        - link "Kibuys.net in Taboola advertising section" [ref=e1065]: Kibuys.net
+                        - button "Search Now" [ref=e1067]
+              - link "About Taboola recommendations (opens dialog)" [ref=e1069] [cursor=pointer]:
+                - /url: "https://popup.taboola.com/en/?template=colorbox&utm_source=cricbuzz-cricbuzzcom&utm_medium=referral&utm_content=thumbnails-rr:Right Home Thumbnails:"
+                - text: by Taboola
+  - contentinfo:
+    - generic [ref=e1071]:
+      - generic [ref=e1072]:
+        - link "Cricbuzz" [ref=e1074] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e1076]:
+          - generic [ref=e1077]: APPS
+          - generic [ref=e1078]:
+            - link "Android" [ref=e1079] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.cricbuzz.android
+              - img [ref=e1081]
+              - text: Android
+            - link "iOS" [ref=e1083] [cursor=pointer]:
+              - /url: https://itunes.apple.com/app/id360466413
+              - img [ref=e1085]
+              - text: iOS
+        - generic [ref=e1087]:
+          - generic [ref=e1088]: FOLLOW US ON
+          - generic [ref=e1089]:
+            - link "Facebook" [ref=e1090] [cursor=pointer]:
+              - /url: https://www.facebook.com/cricbuzz
+              - img [ref=e1092]
+              - text: Facebook
+            - link "Twitter" [ref=e1094] [cursor=pointer]:
+              - /url: https://twitter.com/cricbuzz
+              - img [ref=e1096]
+              - text: Twitter
+            - link "Youtube" [ref=e1098] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/cricbuzz
+              - img [ref=e1100]
+              - text: Youtube
+            - link "Pinterest" [ref=e1102] [cursor=pointer]:
+              - /url: https://in.pinterest.com/cricbuzz/
+              - text: Pinterest
+        - generic [ref=e1105]:
+          - generic [ref=e1106]: COMPANY
+          - generic [ref=e1107]:
+            - link "Careers" [ref=e1108] [cursor=pointer]:
+              - /url: /careers
+            - link "Advertise" [ref=e1109] [cursor=pointer]:
+              - /url: /info/advertise
+            - link "Cricbuzz TV Ads" [ref=e1110] [cursor=pointer]:
+              - /url: /product-blog/cricbuzz-mobile-apps-tv-ad-cricket-ka-keeda
+            - link "About Us" [ref=e1111] [cursor=pointer]:
+              - /url: /info/about
+            - link "Privacy Notice" [ref=e1112] [cursor=pointer]:
+              - /url: /info/privacy
+            - link "Terms of Service" [ref=e1113] [cursor=pointer]:
+              - /url: /info/terms
+      - generic [ref=e1114]:
+        - text: © 2026 Cricbuzz.com, Cricbuzz Platforms Limited. All rights reserved |
+        - link "The Times of India" [ref=e1115] [cursor=pointer]:
+          - /url: https://timesofindia.indiatimes.com/
+        - text: "|"
+        - link "Navbharat Times" [ref=e1116] [cursor=pointer]:
+          - /url: https://navbharattimes.indiatimes.com/
+  - alert [ref=e1117]

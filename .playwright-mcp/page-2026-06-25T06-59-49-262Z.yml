@@ -1,0 +1,168 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - banner [ref=e8]:
+        - generic [ref=e9]:
+          - list "Section Selector" [ref=e12]:
+            - listitem [ref=e13]:
+              - button "WOMEN" [ref=e14] [cursor=pointer]
+            - listitem [ref=e15]:
+              - button "MEN" [ref=e16] [cursor=pointer]
+            - listitem [ref=e17]:
+              - button "MASSIMO DUTTI WORLD" [ref=e18] [cursor=pointer]
+          - link "Go to home" [ref=e21] [cursor=pointer]:
+            - /url: /us/
+            - img [ref=e24]
+          - list [ref=e39]:
+            - listitem [ref=e40]:
+              - button "SEARCH" [ref=e42] [cursor=pointer]:
+                - generic [ref=e43]: SEARCH
+            - listitem [ref=e44]:
+              - button "LOG IN" [ref=e46] [cursor=pointer]:
+                - generic [ref=e47]: LOG IN
+            - listitem [ref=e48]:
+              - button "BAG" [ref=e50] [cursor=pointer]:
+                - generic [ref=e51]: BAG
+        - generic:
+          - generic:
+            - generic:
+              - img
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - list "Section Selector" [ref=e56]
+          - button "Close menu" [ref=e58] [cursor=pointer]:
+            - img [ref=e61]
+        - generic [ref=e63]:
+          - generic [ref=e73]:
+            - 'button "Woman in a black jacket, Bermuda shorts, and a purse walking along the coast by the sea. Relaxed style. Text: UP TO 50%."':
+              - 'img "Woman in a black jacket, Bermuda shorts, and a purse walking along the coast by the sea. Relaxed style. Text: UP TO 50%." [ref=e74] [cursor=pointer]'
+          - navigation [ref=e76]
+        - link "Go to home" [ref=e80] [cursor=pointer]:
+          - /url: /us/
+          - img [ref=e83]
+    - generic [ref=e100]:
+      - heading "PAGE NOT FOUND" [level=1] [ref=e103]
+      - heading "The page may have been removed, changed, or is temporarily unavailable." [level=3] [ref=e106]
+      - generic [ref=e108]:
+        - button "Navigate to Home Women" [ref=e109] [cursor=pointer]: See woman
+        - button "Navigate to Home Men" [ref=e110] [cursor=pointer]: See man
+    - contentinfo [ref=e116]:
+      - list [ref=e118]:
+        - listitem [ref=e119]:
+          - generic [ref=e121]:
+            - button "JOIN MASSIMO DUTTI" [ref=e122] [cursor=pointer]
+            - generic:
+              - link [ref=e123] [cursor=pointer]:
+                - /url: /us/lookbook/lookbook-2072727
+                - text: DOWNLOAD OUR APP
+              - link [ref=e124] [cursor=pointer]:
+                - /url: https://www.massimodutti.com/us/en/subscription/md
+                - text: SUBSCRIBE TO NEWSLETTER
+        - listitem [ref=e125]:
+          - generic [ref=e127]:
+            - button "SOCIAL" [ref=e128] [cursor=pointer]
+            - generic:
+              - link [ref=e129] [cursor=pointer]:
+                - /url: https://www.instagram.com/massimodutti/
+                - text: INSTAGRAM
+              - link [ref=e130] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@massimodutti?lang=en
+                - text: TIK TOK
+              - link [ref=e131] [cursor=pointer]:
+                - /url: https://www.facebook.com/MassimoDuttiOfficial
+                - text: FACEBOOK
+              - link [ref=e132] [cursor=pointer]:
+                - /url: https://www.pinterest.es/massimodutti/
+                - text: PINTEREST
+              - link [ref=e133] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/MassimoDuttiOfficial
+                - text: YOUTUBE
+              - link [ref=e134] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/massimodutti/posts/?feedView=all
+                - text: LINKEDIN
+        - listitem [ref=e135]:
+          - generic [ref=e137]:
+            - button "HELP" [ref=e138] [cursor=pointer]
+            - generic:
+              - link [ref=e139] [cursor=pointer]:
+                - /url: /us/contact-page
+                - text: CONTACT
+              - link [ref=e140] [cursor=pointer]:
+                - /url: /us/help
+                - text: FREQUENTLY ASKED QUESTIONS
+              - button [ref=e141] [cursor=pointer]: ACCESSIBILITY
+              - link [ref=e142] [cursor=pointer]:
+                - /url: /us/guest-login
+                - text: TRACK YOUR ORDER
+        - listitem [ref=e143]:
+          - generic [ref=e145]:
+            - button "SERVICES" [ref=e146] [cursor=pointer]
+            - generic:
+              - link [ref=e147] [cursor=pointer]:
+                - /url: /us/gift-card
+                - text: GIFT CARD
+              - link [ref=e148] [cursor=pointer]:
+                - /url: /us/help/faqs_section_my-orders
+                - text: DELIVERY INFORMATION
+        - listitem [ref=e149]:
+          - generic [ref=e151]:
+            - button "COMPANY" [ref=e152] [cursor=pointer]
+            - generic:
+              - link [ref=e153] [cursor=pointer]:
+                - /url: /us/landing/company
+                - text: ABOUT MASSIMO DUTTI
+              - link [ref=e154] [cursor=pointer]:
+                - /url: /us/store-locator
+                - text: STORE LOCATOR
+              - link [ref=e155] [cursor=pointer]:
+                - /url: mailto:press@massimodutti.com
+                - text: PRESS
+              - link [ref=e156] [cursor=pointer]:
+                - /url: https://www.inditexpeople.com/us/en/joinus?utm_source=massimodutti.com&utm_medium=ecommerce&utm_campaign=brands-work-with-us
+                - text: WORK WITH US
+        - listitem [ref=e157]:
+          - generic [ref=e159]:
+            - button "LEGAL" [ref=e160] [cursor=pointer]
+            - generic:
+              - link [ref=e161] [cursor=pointer]:
+                - /url: https://static.massimodutti.net/3/static2/itxwebstandard/pdf/purchase_conditions/34009527/general_conditions-1.pdf?ts=20260624015704
+                - text: PURCHASE CONDITIONS
+              - link [ref=e162] [cursor=pointer]:
+                - /url: https://static.massimodutti.net/3/static2/itxwebstandard/pdf/privacy_policy/34009527/privacy_policy-1.pdf?20260624015704
+                - text: PRIVACY POLICY
+              - link [ref=e163] [cursor=pointer]:
+                - /url: /us/help/faqs_section_returns-1
+                - text: RETURN POLICY
+              - link [ref=e164] [cursor=pointer]:
+                - /url: https://static.massimodutti.net/3/static2//itxwebstandard/pdf/cookie_policy/34009527/cookie_policy-1.pdf?ts=20260624015704
+                - text: COOKIES INFORMATION
+              - button [ref=e165] [cursor=pointer]: DO NOT SELL OR SHARE MY PERSONAL INFORMATION
+              - link [ref=e166] [cursor=pointer]:
+                - /url: https://www.massimodutti.com/us/en/subscription/newsletter_unsubscribe
+                - text: UNSUBSCRIBE FROM THE NEWSLETTER
+      - generic [ref=e167]:
+        - list [ref=e168]:
+          - listitem [ref=e169]:
+            - generic [ref=e170]: CHANGE MARKET
+          - listitem [ref=e171]:
+            - button "UNITED STATES OF AMERICA ($)" [ref=e172] [cursor=pointer]
+        - list [ref=e173]:
+          - listitem [ref=e174]:
+            - generic [ref=e175]: SELECT A LANGUAGE
+          - listitem [ref=e176]:
+            - button "EN" [ref=e177] [cursor=pointer]
+          - listitem [ref=e178]:
+            - button "ES" [ref=e179] [cursor=pointer]
+      - link "Go to the homepage" [ref=e182] [cursor=pointer]:
+        - /url: https://www.massimodutti.com/us/
+        - img [ref=e185]
+      - generic [ref=e199]:
+        - generic [ref=e200]: SUBSCRIBE TO OUR NEWSLETTER AND WE WILL SEND YOU INFORMATION ABOUT OUR NEW PRODUCTS AND TRENDS.
+        - list [ref=e202]:
+          - listitem [ref=e203]:
+            - link "SUBSCRIBE" [ref=e204] [cursor=pointer]:
+              - /url: /us/subscription/md
+          - listitem [ref=e205]:
+            - link "UNSUBSCRIBE" [ref=e206] [cursor=pointer]:
+              - /url: /us/subscription/newsletter_unsubscribe
+  - status
