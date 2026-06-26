@@ -25,6 +25,9 @@ GCAL_CREDENTIALS = os.environ.get(
     "GOOGLE_OAUTH_CREDENTIALS",
     os.path.join(os.path.dirname(__file__), "gcp-oauth.keys.json"),
 )
+GOOGLE_CLIENT_ID = os.environ["GOOGLE_OAUTH_CLIENT_ID"]
+GOOGLE_CLIENT_SECRET = os.environ["GOOGLE_OAUTH_CLIENT_SECRET"]
+
 
 mcp_servers = [
     MCP(local=StdioTransport(command="uvx", args=["mcp-server-time"]))
@@ -41,6 +44,17 @@ mcp_servers = [
             env={"GOOGLE_OAUTH_CREDENTIALS": GCAL_CREDENTIALS},
         ))
         .prefix_tools("gcal"),
+    MCP(local=StdioTransport(
+            command="uvx",
+            args=["workspace-mcp", "--single-user", "--tools", "gmail", "tasks"],
+            env={
+                "GOOGLE_OAUTH_CLIENT_ID": GOOGLE_CLIENT_ID,
+                "GOOGLE_OAUTH_CLIENT_SECRET": GOOGLE_CLIENT_SECRET,
+                "OAUTHLIB_INSECURE_TRANSPORT": "1",
+            },
+        ))
+        .prefix_tools("google"),
+
 ]
 
 agent = Agent(
