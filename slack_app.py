@@ -41,20 +41,39 @@ def make_confirm(channel):
     return confirm
 
 
+async def resolve(approved, body):
+    cid = body["actions"][0]["value"]
+    fut = pending.get(cid)
+    if fut and not fut.done():
+        fut.set_result(approved)
+
+    # Edit the original message: drop the buttons, show the outcome.
+    original = body["message"]["blocks"][0]   # the section block with the prompt
+    status = (
+        f"Approved by <@{body['user']['id']}>" if approved
+        else f" Denied by <@{body['user']['id']}>"
+    )
+    await app.client.chat_update(
+        channel=body["channel"]["id"],
+        ts=body["message"]["ts"],
+        text=status,
+        blocks=[
+            original,
+            {"type": "context", "elements": [{"type": "mrkdwn", "text": status}]},
+        ],
+    )
+
+
 @app.action("approve")
 async def on_approve(ack, body):
     await ack()
-    fut = pending.get(body["actions"][0]["value"])
-    if fut and not fut.done():
-        fut.set_result(True)
+    await resolve(True, body)
 
 
 @app.action("deny")
 async def on_deny(ack, body):
     await ack()
-    fut = pending.get(body["actions"][0]["value"])
-    if fut and not fut.done():
-        fut.set_result(False)
+    await resolve(False, body)
 
 
 async def handle(event, say):
