@@ -70,13 +70,18 @@ async def handle(event, say):
 
     channel = event["channel"]
 
+    # Immediate feedback so the user isn't staring at silence while tools run.
+    placeholder = await say(text="_…thinking_")
+
     history = histories.get(channel, [])
     result = await agent.run(
         text, message_history=history,
         deps=Deps(confirm=make_confirm(channel)),
     )
-    histories[channel] = (history + result.new_messages())[-30:]
-    await say(text=result.output)
+    histories[channel] = (history + result.new_messages())[-12:]
+    await app.client.chat_update(
+        channel=channel, ts=placeholder["ts"], text=result.output,
+    )
 
 
 @app.event("app_mention")

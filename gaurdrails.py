@@ -10,6 +10,14 @@ READONLY = ("read", "list", "search", "get", "current", "fetch",
 DESTRUCTIVE = ("delete", "remove", "destroy", "erase", "clear", "cancel",
                "stop", "abort", "terminate", "end", "close", "trash")
 
+# Benign local tools (in-process timer/mac servers) that should never prompt.
+# timer_cancel_timer is intentionally absent — cancelling stays gated.
+LOCAL_SAFE = frozenset({
+    "mac_notify", "mac_set_volume", "mac_clipboard_get", "mac_clipboard_set",
+    "mac_open_app", "mac_open_url", "mac_screenshot",
+    "timer_set_timer", "timer_set_reminder", "timer_list_timers",
+})
+
 
 @dataclass
 class Deps:
@@ -31,6 +39,8 @@ async def _terminal_confirm(message, destructive):
 
 async def _confirm(ctx, *, call, tool_def, args, handler):
     name = call.tool_name
+    if name in LOCAL_SAFE:
+        return await handler(args)
     if _has(name, READONLY) and not _has(name, DESTRUCTIVE):
         return await handler(args)
 

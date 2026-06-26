@@ -15,13 +15,14 @@ from pydantic_ai.capabilities import (
 
 from prompts import SYSTEM_INSTRUCTIONS
 from gaurdrails import guardrails, Deps
+from timer_tools import timer_server
+from mac_tools import mac_server
 
 load_dotenv()
 logfire.configure()
 logfire.instrument_pydantic_ai()
 
 WOLFRAM_MCP_URL = os.environ.get("WOLFRAM_MCP_URL")
-BROWSERBASE_API_KEY = os.environ["BROWSERBASE_API_KEY"]
 GCAL_CREDENTIALS = os.environ.get(
     "GOOGLE_OAUTH_CREDENTIALS",
     os.path.join(os.path.dirname(__file__), "gcp-oauth.keys.json"),
@@ -33,15 +34,14 @@ OBSIDIAN_VAULT = os.environ["OBSIDIAN_VAULT"]
 
 
 
+# Everyday servers are NOT deferred so the model sees them directly and calls them
+# (qwen3:30b reliably uses visible tools but does not reliably call the ToolSearch
+# discovery tool — deferred servers were being ignored, e.g. calendar queries).
+# Only the heavy/rare servers stay deferred to keep the prompt from ballooning:
+# Playwright (~25 tools) and Wolfram. They're discoverable via ToolSearch when needed.
 mcp_servers = [
     MCP(local=StdioTransport(command="uvx", args=["mcp-server-time"]))
         .prefix_tools("time"),
-    MCP(local=StdioTransport(command="npx", args=["-y", "@playwright/mcp@latest"]))
-        .prefix_tools("browser"),
-    MCP(local=StreamableHttpTransport(url=WOLFRAM_MCP_URL))
-        .prefix_tools("wolfram"),
-    MCP(f"https://mcp.browserbase.com/mcp?browserbaseApiKey={BROWSERBASE_API_KEY}")
-        .prefix_tools("bb"),
     MCP(local=StdioTransport(
             command="npx",
             args=["-y", "@cocal/google-calendar-mcp"],
@@ -61,12 +61,12 @@ mcp_servers = [
     MCP(local=StdioTransport(
             command="npx",
             args=["-y", "@modelcontextprotocol/server-filesystem", ALLOWED_FILE_DIR],
-        ))
+        ), id="files", defer_loading=True)
         .prefix_tools("files"),
     MCP(local=StdioTransport(
             command="npx",
             args=["-y", "obsidian-mcp", OBSIDIAN_VAULT],
-        ))
+        ), id="notes", defer_loading=True)
         .prefix_tools("notes"),
     MCP(local=StdioTransport(
             command="npx",
@@ -75,20 +75,30 @@ mcp_servers = [
                 "SLACK_BOT_TOKEN": os.environ["SLACK_BOT_TOKEN"],
                 "SLACK_TEAM_ID": os.environ["SLACK_TEAM_ID"],
             },
-        ))
+        ), id="slack", defer_loading=True)
         .prefix_tools("slack"),
 
+    # In-process FastMCP servers (timers fire on this loop) — always available.
+    MCP(local=timer_server).prefix_tools("timer"),
+    MCP(local=mac_server).prefix_tools("mac"),
 
+    # Heavy/rare — kept deferred (discoverable via ToolSearch) to limit prompt size.
+    MCP(local=StdioTransport(command="npx", args=["-y", "@playwright/mcp@latest"]),
+        id="browser", defer_loading=True)
+        .prefix_tools("browser"),
+    MCP(local=StreamableHttpTransport(url=WOLFRAM_MCP_URL),
+        id="wolfram", defer_loading=True)
+        .prefix_tools("wolfram"),
 ]
 
 agent = Agent(
             name = "jarvis",
-            model = "ollama:qwen3",
+            model = "ollama:qwen3:30b",
             instructions = SYSTEM_INSTRUCTIONS,
             retries = 3,
             capabilities = [
                 guardrails,
-                WebSearch(local='duckduckgo'),
+                WebSearch(native=False, local='duckduckgo'),
                 WebFetch(local=True),
                 ToolSearch(strategy="keywords"),
                 *mcp_servers
@@ -106,7 +116,7 @@ def current_date() -> str:
 
 async def main():
     message_history = []
-    MAX_MEMORY_MESSAGES = 30
+    MAX_MEMORY_MESSAGES = 17
 
     # Run the agent in a loop to accept user input
     async with agent:
