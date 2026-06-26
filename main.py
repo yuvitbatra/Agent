@@ -1,5 +1,5 @@
-import asyncio
 import os
+import asyncio
 import logfire
 
 from datetime import datetime
@@ -13,6 +13,7 @@ from pydantic_ai.capabilities import (
     )
 
 from prompts import SYSTEM_INSTRUCTIONS
+from gaurdrails import guardrails
 
 load_dotenv()
 logfire.configure()
@@ -48,6 +49,7 @@ agent = Agent(
             instructions = SYSTEM_INSTRUCTIONS,
             retries = 3,
             capabilities = [
+                guardrails,
                 Thinking(effort="low"),
                 WebSearch(local='duckduckgo'),
                 WebFetch(local=True),
