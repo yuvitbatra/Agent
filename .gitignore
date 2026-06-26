@@ -12,3 +12,8 @@ TODO.md
 # Virtual environments
 .venv
 .env
+gcp-oauth.keys.json
+
+# other
+.playwright-mcp/
+.ruff_cache/

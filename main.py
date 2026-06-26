@@ -1,11 +1,15 @@
 import asyncio
+import os
 import logfire
+
+from datetime import datetime
 
 from dotenv import load_dotenv
 from pydantic_ai import Agent
 from fastmcp.client.transports import StdioTransport, StreamableHttpTransport
 from pydantic_ai.capabilities import (
-    Thinking, WebSearch, WebFetch, MCP
+    Thinking, WebSearch, WebFetch, MCP,
+    ToolSearch
     )
 
 from prompts import SYSTEM_INSTRUCTIONS
@@ -14,28 +18,56 @@ load_dotenv()
 logfire.configure()
 logfire.instrument_pydantic_ai()
 
+WOLFRAM_MCP_URL = os.environ.get("WOLFRAM_MCP_URL")
+BROWSERBASE_API_KEY = os.environ["BROWSERBASE_API_KEY"]
+GCAL_CREDENTIALS = os.environ.get(
+    "GOOGLE_OAUTH_CREDENTIALS",
+    os.path.join(os.path.dirname(__file__), "gcp-oauth.keys.json"),
+)
+
 mcp_servers = [
     MCP(local=StdioTransport(command="uvx", args=["mcp-server-time"]))
         .prefix_tools("time"),
     MCP(local=StdioTransport(command="npx", args=["-y", "@playwright/mcp@latest"]))
         .prefix_tools("browser"),
+    MCP(local=StreamableHttpTransport(url=WOLFRAM_MCP_URL))
+        .prefix_tools("wolfram"),
+    MCP(f"https://mcp.browserbase.com/mcp?browserbaseApiKey={BROWSERBASE_API_KEY}")
+        .prefix_tools("bb"),
+    MCP(local=StdioTransport(
+            command="npx",
+            args=["-y", "@cocal/google-calendar-mcp"],
+            env={"GOOGLE_OAUTH_CREDENTIALS": GCAL_CREDENTIALS},
+        ))
+        .prefix_tools("gcal"),
 ]
 
 agent = Agent(
             name = "jarvis",
             model = "ollama:qwen3",
             instructions = SYSTEM_INSTRUCTIONS,
+            retries = 3,
             capabilities = [
-                Thinking(effort="medium"),
+                Thinking(effort="low"),
                 WebSearch(local='duckduckgo'),
                 WebFetch(local=True),
+                ToolSearch(strategy="keywords"),
                 *mcp_servers
             ]
     )
 
+@agent.instructions
+def current_date() -> str:
+    now = datetime.now().astimezone()
+    return (
+        f"The current date is {now:%A, %Y-%m-%d} ({now:%Z}). "
+        "When the user asks about calendar events or dates without specifying a "
+        "year or range, assume they mean dates on or after today."
+    )
+
 async def main():
     message_history = []
-    MAX_MEMORY_MESSAGES = 10
+    MAX_MEMORY_MESSAGES = 30
 
     # Run the agent in a loop to accept user input
     async with agent:
@@ -44,20 +76,23 @@ async def main():
             if user_input.lower() == "exit":
                 print("goodbye!")
                 break
-            async with agent.run_stream(
-                    user_input,
-                    message_history= message_history
-                ) as response:
-                async for text in response.stream_text(delta=True):
-                    print(text, end='', flush=True)
-                    await asyncio.sleep(0.03)  
+            try:
+                async with agent.run_stream(
+                        user_input,
+                        message_history= message_history
+                    ) as response:
+                    async for text in response.stream_text(delta=True):
+                        print(text, end='', flush=True)
 
-            print()
+                print()
 
-            message_history.extend(response.new_messages())
-
-            if len(message_history) > MAX_MEMORY_MESSAGES:
-                message_history = message_history[-MAX_MEMORY_MESSAGES:]
+                message_history.extend(response.new_messages())
+            except Exception as e:
+                print(f"\n[error] {type(e).__name__}: {e}")
+                continue
+            finally:
+                if len(message_history) > MAX_MEMORY_MESSAGES:
+                    message_history = message_history[-MAX_MEMORY_MESSAGES:]
 
 if __name__ == "__main__":
     asyncio.run(main())
