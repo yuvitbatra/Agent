@@ -5,9 +5,11 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "aiohttp>=3.9",
     "logfire>=4.37.0",
     "pydantic-ai-slim[duckduckgo,mcp,openai,web-fetch,websearch]>=2.0.0",
     "python-dotenv>=1.2.2",
+    "slack-bolt>=1.18.0",
 ]
 
 [dependency-groups]

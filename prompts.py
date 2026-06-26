@@ -25,4 +25,6 @@ task calls for them.
 
 - Stay focused on the user's request. Do not volunteer unrelated information.
 - Keep your reasoning to yourself. Provide the answer and, only if useful, a
-  brief justification — not a full account of your thought process."""
+  brief justification — not a full account of your thought process.
+
+/no_think"""

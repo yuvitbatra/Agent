@@ -1,0 +1,100 @@
+import os
+import re
+import uuid
+import asyncio
+from slack_bolt.async_app import AsyncApp
+from slack_bolt.adapter.socket_mode.async_handler import AsyncSocketModeHandler
+
+from main import agent
+from gaurdrails import Deps
+
+app = AsyncApp(token=os.environ["SLACK_BOT_TOKEN"])
+
+histories = {}        # channel -> message_history
+pending = {}          # confirmation id -> Future
+seen = set()          # de-dupe event ids
+
+
+def make_confirm(channel):
+    async def confirm(message, destructive):
+        cid = str(uuid.uuid4())
+        fut = asyncio.get_running_loop().create_future()
+        pending[cid] = fut
+        await app.client.chat_postMessage(
+            channel=channel, text=message,
+            blocks=[
+                {"type": "section", "text": {"type": "mrkdwn", "text": message}},
+                {"type": "actions", "elements": [
+                    {"type": "button", "action_id": "approve", "value": cid,
+                     "style": "primary", "text": {"type": "plain_text", "text": "Approve"}},
+                    {"type": "button", "action_id": "deny", "value": cid,
+                     "style": "danger", "text": {"type": "plain_text", "text": "Deny"}},
+                ]},
+            ],
+        )
+        try:
+            return await asyncio.wait_for(fut, timeout=120)
+        except asyncio.TimeoutError:
+            return False
+        finally:
+            pending.pop(cid, None)
+    return confirm
+
+
+@app.action("approve")
+async def on_approve(ack, body):
+    await ack()
+    fut = pending.get(body["actions"][0]["value"])
+    if fut and not fut.done():
+        fut.set_result(True)
+
+
+@app.action("deny")
+async def on_deny(ack, body):
+    await ack()
+    fut = pending.get(body["actions"][0]["value"])
+    if fut and not fut.done():
+        fut.set_result(False)
+
+
+async def handle(event, say):
+    # de-dupe Slack retries
+    key = event.get("client_msg_id") or event.get("ts")
+    if key in seen:
+        return
+    seen.add(key)
+
+    text = re.sub(r"<@[^>]+>", "", event.get("text", "")).strip()
+    if not text:
+        return
+
+    channel = event["channel"]
+
+    history = histories.get(channel, [])
+    result = await agent.run(
+        text, message_history=history,
+        deps=Deps(confirm=make_confirm(channel)),
+    )
+    histories[channel] = (history + result.new_messages())[-30:]
+    await say(text=result.output)
+
+
+@app.event("app_mention")
+async def on_mention(event, say):
+    await handle(event, say)
+
+
+@app.event("message")
+async def on_message(event, say):
+    if event.get("channel_type") == "im" and not event.get("bot_id"):
+        await handle(event, say)
+
+
+async def main():
+    async with agent:
+        handler = AsyncSocketModeHandler(app, os.environ["SLACK_APP_TOKEN"])
+        await handler.start_async()
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
