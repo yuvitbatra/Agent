@@ -1,0 +1,39 @@
+# Runs the Jarvis Slack bot (Socket Mode) plus its Redis conversation store.
+#
+# The 30B chat model and the embedding model run in *host* Ollama, not in a
+# container, so the bot reaches them over host.docker.internal. Everything the
+# bot needs at runtime comes from .env (Slack tokens, Google OAuth, Groq key …).
+#
+#   docker compose up --build
+#
+services:
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - redis-data:/data
+
+  jarvis:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    depends_on:
+      - redis
+    # Let the container reach Ollama running on the host machine.
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      # Override the .env values so they point at the compose network / host.
+      - REDIS_URL=redis://redis:6379
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434/v1
+      - MEMORY_DB_PATH=/data/memory.db
+    volumes:
+      - jarvis-data:/data                                   # persists memory.db
+      # Mount the same host paths the file/notes MCPs are configured to use so
+      # they resolve identically inside the container.
+      - ${ALLOWED_FILE_DIR}:${ALLOWED_FILE_DIR}
+      - ${OBSIDIAN_VAULT}:${OBSIDIAN_VAULT}
+
+volumes:
+  redis-data:
+  jarvis-data:

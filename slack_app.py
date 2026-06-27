@@ -7,6 +7,7 @@ from slack_bolt.adapter.socket_mode.async_handler import AsyncSocketModeHandler
 
 from main import agent
 from gaurdrails import Deps
+from convo_store import set_session, log_turn
 
 app = AsyncApp(token=os.environ["SLACK_BOT_TOKEN"])
 
@@ -88,6 +89,7 @@ async def handle(event, say):
         return
 
     channel = event["channel"]
+    set_session(channel)
 
     # Immediate feedback so the user isn't staring at silence while tools run.
     placeholder = await say(text="_…thinking_")
@@ -98,6 +100,8 @@ async def handle(event, say):
         deps=Deps(confirm=make_confirm(channel)),
     )
     histories[channel] = (history + result.new_messages())[-12:]
+    await log_turn("user", text)
+    await log_turn("assistant", result.output)
     await app.client.chat_update(
         channel=channel, ts=placeholder["ts"], text=result.output,
     )

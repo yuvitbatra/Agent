@@ -10,7 +10,15 @@ dependencies = [
     "logfire>=4.37.0",
     "pydantic-ai-slim[duckduckgo,mcp,openai,web-fetch]>=2.0.0",
     "python-dotenv>=1.2.2",
+    "redis>=5.0",
     "slack-bolt>=1.18.0",
+]
+
+[project.optional-dependencies]
+# Voice front-end only. Pulls torch (~heavy), so it's kept out of the default
+# install and the Docker image. Install locally with: uv sync --extra voice
+voice = [
+    "kokoro>=0.9.4",
 ]
 
 [dependency-groups]

@@ -17,6 +17,8 @@ from prompts import SYSTEM_INSTRUCTIONS
 from gaurdrails import guardrails, Deps
 from timer_tools import timer_server
 from mac_tools import mac_server
+from memory_tools import memory_server, memories_block
+from convo_store import convo_server, set_session, log_turn
 
 load_dotenv()
 logfire.configure()
@@ -81,6 +83,8 @@ mcp_servers = [
     # In-process FastMCP servers (timers fire on this loop) — always available.
     MCP(local=timer_server).prefix_tools("timer"),
     MCP(local=mac_server).prefix_tools("mac"),
+    MCP(local=memory_server).prefix_tools("memory"),
+    MCP(local=convo_server).prefix_tools("convo"),
 
     # Heavy/rare — kept deferred (discoverable via ToolSearch) to limit prompt size.
     MCP(local=StdioTransport(command="npx", args=["-y", "@playwright/mcp@latest"]),
@@ -114,11 +118,18 @@ def current_date() -> str:
         "year or range, assume they mean dates on or after today."
     )
 
+
+@agent.instructions
+def known_memories() -> str:
+    block = memories_block()
+    return f"What you remember about the user:\n{block}" if block else ""
+
 async def main():
     message_history = []
     MAX_MEMORY_MESSAGES = 17
 
     # Run the agent in a loop to accept user input
+    set_session("terminal")
     async with agent:
         while True:
             user_input = await asyncio.to_thread(input, "> ")
@@ -126,6 +137,7 @@ async def main():
                 print("goodbye!", flush=True)
                 os._exit(0)
             try:
+                reply = ""
                 async with agent.run_stream(
                         user_input,
                         message_history= message_history,
@@ -133,10 +145,13 @@ async def main():
                     ) as response:
                     async for text in response.stream_text(delta=True):
                         print(text, end='', flush=True)
+                        reply += text
 
                 print()
 
                 message_history.extend(response.new_messages())
+                await log_turn("user", user_input)
+                await log_turn("assistant", reply)
             except Exception as e:
                 print(f"\n[error] {type(e).__name__}: {e}")
                 continue

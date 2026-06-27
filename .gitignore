@@ -17,3 +17,7 @@ gcp-oauth.keys.json
 # other
 .playwright-mcp/
 .ruff_cache/
+
+# memory / runtime data
+memory.db
+screenshots/
